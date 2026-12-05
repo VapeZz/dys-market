@@ -1,0 +1,88 @@
+{
+ "date": "2026-12-04",
+ "game": "pokemon",
+ "theme": "jumps",
+ "cards": [
+  {
+   "id": 713287,
+   "name": "Ditto - 106 (30th Celebration)",
+   "set": "Mega Evolution Promo",
+   "gid": 24451,
+   "game": "pokemon",
+   "now": 1896,
+   "old": 1409,
+   "pct": 34.6,
+   "rarity": "Promo"
+  },
+  {
+   "id": 716198,
+   "name": "Gengar (Prime)",
+   "set": "30th Celebration Classic Collection",
+   "gid": 24837,
+   "game": "pokemon",
+   "now": 5023,
+   "old": 3797,
+   "pct": 32.3,
+   "rarity": "Classic Collection"
+  },
+  {
+   "id": 716233,
+   "name": "Salamence ex - 156/128",
+   "set": "30th Celebration",
+   "gid": 24722,
+   "game": "pokemon",
+   "now": 1217,
+   "old": 946,
+   "pct": 28.6,
+   "rarity": "Special Illustration Rare"
+  },
+  {
+   "id": 642565,
+   "name": "Emolga - 112/086",
+   "set": "Black Bolt",
+   "gid": 24325,
+   "game": "pokemon",
+   "now": 1326,
+   "old": 1034,
+   "pct": 28.2,
+   "rarity": "Illustration Rare"
+  },
+  {
+   "id": 717603,
+   "name": "Mewtwo ex - 151/128",
+   "set": "30th Celebration",
+   "gid": 24722,
+   "game": "pokemon",
+   "now": 3869,
+   "old": 3056,
+   "pct": 26.6,
+   "rarity": "Special Illustration Rare"
+  }
+ ],
+ "card": {
+  "id": 713287,
+  "name": "Ditto - 106 (30th Celebration)",
+  "set": "Mega Evolution Promo",
+  "gid": 24451,
+  "game": "pokemon",
+  "now": 1896,
+  "old": 1409,
+  "pct": 34.6,
+  "rarity": "Promo"
+ },
+ "caption": "This Pokémon card jumped 35% this week 📈 Can you guess it before #1?\nPrices: TCGplayer market\n\n1. Ditto - 106 (30th Celebration) (Mega Evolution Promo): $18.96, up 35%\n2. Gengar (Prime) (30th Celebration Classic Collection): $50.23, up 32%\n3. Salamence ex (30th Celebration): $12.17, up 29%\n4. Emolga (Black Bolt): $13.26, up 28%\n5. Mewtwo ex (30th Celebration): $38.69, up 27%\n\nWhich one would you buy? 👇 Check your Pokémon cards free at market.driveyourstyle.net (link in bio)\n\n#pokemon #pokemoncards #pokemontcg #cardcollecting #tcg",
+ "slides": [
+  "https://market.driveyourstyle.net/social-daily/2026-12-04/slide-1.jpg",
+  "https://market.driveyourstyle.net/social-daily/2026-12-04/slide-2.jpg",
+  "https://market.driveyourstyle.net/social-daily/2026-12-04/slide-3.jpg",
+  "https://market.driveyourstyle.net/social-daily/2026-12-04/slide-4.jpg",
+  "https://market.driveyourstyle.net/social-daily/2026-12-04/slide-5.jpg",
+  "https://market.driveyourstyle.net/social-daily/2026-12-04/slide-6.jpg",
+  "https://market.driveyourstyle.net/social-daily/2026-12-04/slide-7.jpg"
+ ],
+ "short": "https://market.driveyourstyle.net/social-daily/2026-12-04/short.mp4",
+ "short_title": "This Pokémon card jumped 35% this week 📈 Can you guess it before #1? #pokemon",
+ "title": "Pokémon card up 35% 👀 Guess it",
+ "voice": "af_heart",
+ "seconds": 22.3
+}

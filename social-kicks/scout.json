@@ -1,0 +1,94 @@
+{
+ "at": "2026-12-04T17:41Z",
+ "from": "2026-12-05",
+ "to": "2026-12-05",
+ "pairs": [
+  {
+   "c": "HJ6779-002",
+   "n": "Air Jordan 10 \"Sacramento\"",
+   "d": "2026-12-05",
+   "r": 215,
+   "b": "Jordan",
+   "h": 2,
+   "n_ask": 10,
+   "low": 239.99,
+   "p25": 287.5,
+   "med": 350.4
+  },
+  {
+   "c": "IZ1476-001",
+   "n": "Nike Air Foamposite One \"Mummy\"",
+   "d": "2026-12-05",
+   "r": 240,
+   "b": "Nike",
+   "h": 2,
+   "n_ask": 1,
+   "low": 231.95,
+   "p25": 231.95,
+   "med": 231.95
+  },
+  {
+   "c": "JF3474-700",
+   "n": "Nike Caitlin 1 PVD \"Warning Code\"",
+   "d": "2026-12-05",
+   "r": 140,
+   "b": "Nike",
+   "h": 1,
+   "n_ask": 0
+  },
+  {
+   "c": "IZ1481-300",
+   "n": "Nike Zoom Hyperflight \"Green Apple\"",
+   "d": "2026-12-05",
+   "r": 170,
+   "b": "Nike",
+   "h": 1,
+   "n_ask": 0
+  },
+  {
+   "c": "KK2889",
+   "n": "Pharrell x adidas Adistar Jellyfish \"Auburn Timber\"",
+   "d": "2026-12-05",
+   "r": 300,
+   "b": "adidas",
+   "h": 2,
+   "n_ask": 5,
+   "low": 371.0,
+   "p25": 420.48,
+   "med": 480.0
+  },
+  {
+   "c": "KK2888",
+   "n": "Pharrell x adidas Adistar Jellyfish \"Dark Brown Frozen Green\"",
+   "d": "2026-12-05",
+   "r": 300,
+   "b": "adidas",
+   "h": 2,
+   "n_ask": 14,
+   "low": 195.85,
+   "p25": 368.25,
+   "med": 409.99
+  },
+  {
+   "c": "IU0734-001",
+   "n": "SoleFly x Air Jordan 5",
+   "d": "2026-12-05",
+   "r": 225,
+   "b": "Jordan",
+   "h": 3,
+   "n_ask": 43,
+   "low": 299.0,
+   "p25": 329.99,
+   "med": 349.0
+  },
+  {
+   "c": "IW1290-001",
+   "n": "Tekken x Nike Air Max 1 Low Poly \"Combo\"",
+   "d": "2026-12-05",
+   "r": 160,
+   "b": "Nike",
+   "h": 2,
+   "n_ask": 0
+  }
+ ]
+}
