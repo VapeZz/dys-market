@@ -1,0 +1,97 @@
+{
+ "date": "2026-11-30",
+ "mode": "recap",
+ "title": "Did it flip? Nov 17–27",
+ "first": "Did it flip? 📈 0 of last week's 5 drops made money on eBay after fees",
+ "caption": "Did it flip? 📈 0 of last week's 5 drops made money on eBay after fees\n\nOur calls before release: 2 of 3 right ✅\n\n1. Nike Caitlin 1 \"Cave Stone\": $140 retail → $176 eBay (−$4) · Wash (we said Drop)\n2. One Block Down x Nike Air Max 95 Lux \"Black\": $200 retail → $240 eBay (−$10) · Wash\n3. Air Jordan 4 \"Bred\" 2026: $230 retail → $259 eBay (−$25) · Bricked (we said Cop)\n4. Nike Caitlin 1 \"Snow White\": $140 retail → $110 eBay (−$71) · Bricked (we said Drop)\n5. Air Jordan 3 \"Lola Bunny\": $155 retail → $105 eBay (−$91) · Bricked\n\neBay = median sold price (5+ sales) or the low end of new pairs listed. Profit after ~8% tax, eBay fees and shipping. Prices vary by size and change fast.\n\nDid you cop any of these? 👇 Think we got one wrong? Tell us.\n\n🛒 Links for every pair (eBay links are affiliate links): market.driveyourstyle.net/social-kicks (link in bio)\n\n#sneakers #sneakerreleases #copordrop #resell #sneakerhead #jordan #nike #kicks #sneakernews #lasvegas #driveyourstyle",
+ "caption_tiktok": "Did it flip? 📈 0 of last week's 5 drops made money on eBay after fees. Our calls went 2 for 3 Did you cop any of these? 👇 Think we got one wrong? Tell us. Links in bio #sneakers #copordrop #resell #jordan #nike",
+ "short_title": "Did these sneakers flip? Our calls went 2 for 3 👟",
+ "slides": [
+  "https://market.driveyourstyle.net/social-kicks/2026-11-30/slide-1.jpg",
+  "https://market.driveyourstyle.net/social-kicks/2026-11-30/slide-2.jpg",
+  "https://market.driveyourstyle.net/social-kicks/2026-11-30/slide-3.jpg",
+  "https://market.driveyourstyle.net/social-kicks/2026-11-30/slide-4.jpg",
+  "https://market.driveyourstyle.net/social-kicks/2026-11-30/slide-5.jpg",
+  "https://market.driveyourstyle.net/social-kicks/2026-11-30/slide-6.jpg",
+  "https://market.driveyourstyle.net/social-kicks/2026-11-30/slide-7.jpg",
+  "https://market.driveyourstyle.net/social-kicks/2026-11-30/slide-8.jpg"
+ ],
+ "slides_tiktok": [
+  "https://market.driveyourstyle.net/social-kicks/2026-11-30/tt-1.jpg",
+  "https://market.driveyourstyle.net/social-kicks/2026-11-30/tt-2.jpg",
+  "https://market.driveyourstyle.net/social-kicks/2026-11-30/tt-3.jpg",
+  "https://market.driveyourstyle.net/social-kicks/2026-11-30/tt-4.jpg",
+  "https://market.driveyourstyle.net/social-kicks/2026-11-30/tt-5.jpg",
+  "https://market.driveyourstyle.net/social-kicks/2026-11-30/tt-6.jpg",
+  "https://market.driveyourstyle.net/social-kicks/2026-11-30/tt-7.jpg",
+  "https://market.driveyourstyle.net/social-kicks/2026-11-30/tt-8.jpg"
+ ],
+ "short": "https://market.driveyourstyle.net/social-kicks/2026-11-30/short.mp4",
+ "page": "https://market.driveyourstyle.net/social-kicks/2026-11-30/",
+ "pairs": [
+  {
+   "c": "IH7423-101",
+   "n": "Nike Caitlin 1 \"Cave Stone\"",
+   "d": "2026-11-17",
+   "r": 140,
+   "v": 175.95,
+   "src": "sold",
+   "call": "wear",
+   "profit": -4.326000000000022,
+   "said": "drop",
+   "right": true
+  },
+  {
+   "c": "IM0704-001",
+   "n": "One Block Down x Nike Air Max 95 Lux \"Black\"",
+   "d": "2026-11-19",
+   "r": 200,
+   "v": 239.99,
+   "src": "sold",
+   "call": "wear",
+   "profit": -10.209199999999981,
+   "said": null,
+   "right": null
+  },
+  {
+   "c": "IX8180-001",
+   "n": "Air Jordan 4 \"Bred\" 2026",
+   "d": "2026-11-27",
+   "r": 230,
+   "v": 259.0,
+   "src": "sold",
+   "call": "drop",
+   "profit": -25.120000000000005,
+   "said": "cop",
+   "right": false
+  },
+  {
+   "c": "IH7423-100",
+   "n": "Nike Caitlin 1 \"Snow White\"",
+   "d": "2026-11-24",
+   "r": 140,
+   "v": 109.95,
+   "src": "sold",
+   "call": "drop",
+   "profit": -70.83355000000002,
+   "said": "drop",
+   "right": true
+  },
+  {
+   "c": "IZ1694-600",
+   "n": "Air Jordan 3 \"Lola Bunny\"",
+   "d": "2026-11-21",
+   "r": 155,
+   "v": 104.86,
+   "src": "sold",
+   "call": "drop",
+   "profit": -91.46694000000001,
+   "said": null,
+   "right": null
+  }
+ ],
+ "score": {
+  "right": 2,
+  "of": 3
+ }
+}
