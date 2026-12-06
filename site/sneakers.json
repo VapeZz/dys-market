@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-12-06",
  "sources": [
   [
    "Sneaker Files",
@@ -10,173 +10,11 @@
    "https://sneakerfiles.com/air-jordan-release-dates"
   ],
   [
-   "Sneaker Files (home)",
-   "https://sneakerfiles.com/"
+   "Complex (Jordan dates)",
+   "https://www.complex.com/sneakers/a/victor-deng/air-jordan-release-dates-december-2026-space-jam-jordan-11"
   ]
  ],
  "releases": [
-  {
-   "d": "2026-11-10",
-   "n": "Nike Air Max 95 \"ACG\"",
-   "cw": "Cocoa Wow/Black-Infinite Black-Tropical Teal",
-   "c": "IX6347-200",
-   "r": 190,
-   "b": "Nike",
-   "h": 1
-  },
-  {
-   "d": "2026-11-10",
-   "n": "Nike Mind 002 Flyknit \"Dark Smoke Grey\"",
-   "cw": "Black/Anthracite-Dark Smoke Grey",
-   "c": "IR2176-002",
-   "r": 145,
-   "b": "Nike",
-   "h": 1
-  },
-  {
-   "d": "2026-11-10",
-   "n": "Reebok Question Mid \"Recoded\"",
-   "cw": null,
-   "c": null,
-   "r": 170,
-   "b": "Reebok",
-   "h": 1
-  },
-  {
-   "d": "2026-11-10",
-   "n": "adidas Anthony Edwards 3 \"Love Letter\"",
-   "cw": "White/Purple-Love Letter",
-   "c": "LM7092",
-   "r": 130,
-   "b": "adidas",
-   "h": 1
-  },
-  {
-   "d": "2026-11-11",
-   "n": "Air Jordan 11 \"Magic Ball\"",
-   "cw": "Light British Tan/Off Noir-Metallic Silver",
-   "c": "IZ1800-200",
-   "r": 235,
-   "b": "Jordan",
-   "h": 2
-  },
-  {
-   "d": "2026-11-11",
-   "n": "Nike Kobe 8 Protro \"Shanghai Fireworks\"",
-   "cw": "Laser Orange/Cinnabar-Safety Orange",
-   "c": "IO6259-800",
-   "r": 200,
-   "b": "Nike",
-   "h": 3
-  },
-  {
-   "d": "2026-11-12",
-   "n": "Jordan Tatum 5 \"South Beach\"",
-   "cw": "Light Smoke Grey/Aurora Green-Marrakesh-Polarised Pink",
-   "c": "IO1746-003",
-   "r": 135,
-   "b": "Jordan",
-   "h": 1
-  },
-  {
-   "d": "2026-11-12",
-   "n": "Nike Air Bakin \"Varsity Royal\"",
-   "cw": "Varsity Royal/Black-White",
-   "c": "IQ5365-400",
-   "r": 170,
-   "b": "Nike",
-   "h": 1
-  },
-  {
-   "d": "2026-11-12",
-   "n": "Vans Old Skool 36 Pearlized \"Marshmallow\"",
-   "cw": "Pearlized Marshmallow White",
-   "c": "VN000ZB8CDA",
-   "r": 130,
-   "b": "Vans",
-   "h": 1
-  },
-  {
-   "d": "2026-11-13",
-   "n": "Nike Air Diamond Turf 2 Patent \"Black Red\"",
-   "cw": "Black/Gym Red-Metallic Gold",
-   "c": "II7066-001",
-   "r": 170,
-   "b": "Nike",
-   "h": 1
-  },
-  {
-   "d": "2026-11-13",
-   "n": "Nike GT Future \"Volt\"",
-   "cw": "Volt/Black",
-   "c": "FZ5590-701",
-   "r": 210,
-   "b": "Nike",
-   "h": 1
-  },
-  {
-   "d": "2026-11-13",
-   "n": "Nike Ja 4 \"Unseen\"",
-   "cw": "Volt/Cobalt Bliss-Black",
-   "c": "IM4135-700",
-   "r": 130,
-   "b": "Nike",
-   "h": 1
-  },
-  {
-   "d": "2026-11-13",
-   "n": "Nike KD 19 \"Aunt Pearl\"",
-   "cw": "Foam Pink/Stadium Green-Metallic Summit White",
-   "c": "IO8111-600",
-   "r": 170,
-   "b": "Nike",
-   "h": 2
-  },
-  {
-   "d": "2026-11-13",
-   "n": "Nike SB Air Force 1 Low \"Navy Black\"",
-   "cw": "Navy/Black",
-   "c": "HM8517-400",
-   "r": 120,
-   "b": "Nike",
-   "h": 1
-  },
-  {
-   "d": "2026-11-13",
-   "n": "Union x Nike Dunk Low \"Natural Selection Eclipse\"",
-   "cw": "Off-Noir/University Gold-Dark Ash-Off-Noir",
-   "c": "IF7380-001",
-   "r": 135,
-   "b": "Nike",
-   "h": 3
-  },
-  {
-   "d": "2026-11-14",
-   "n": "Air Jordan 11 \"Green Screen\"",
-   "cw": "Multi-Color/Gym Green-Lucky Green-Orange Peel",
-   "c": "IQ5700-900",
-   "r": 255,
-   "b": "Jordan",
-   "h": 2
-  },
-  {
-   "d": "2026-11-14",
-   "n": "MEDICOM TOY x Nike Air Force 1 \"BE@RBRICK\"",
-   "cw": "Sail/White-Pale Yellow",
-   "c": "IR1940-101",
-   "r": null,
-   "b": "Nike",
-   "h": 2
-  },
-  {
-   "d": "2026-11-14",
-   "n": "Nike Caitlin 1 \"Racer Blue Pink\"",
-   "cw": "Racer Blue/Metallic Silver-Light Aqua",
-   "c": "JF3474-400",
-   "r": 140,
-   "b": "Nike",
-   "h": 1
-  },
   {
    "d": "2026-11-15",
    "n": "Nike Air Max 90 \"Batman\"",
@@ -629,33 +467,6 @@
   },
   {
    "d": "2026-12-04",
-   "n": "Nike Book 2 \"Christmas\"",
-   "cw": "Bright Crimson/Black-Electric Green",
-   "c": "IO7943-600",
-   "r": 155,
-   "b": "Nike",
-   "h": 1
-  },
-  {
-   "d": "2026-12-04",
-   "n": "Nike LeBron 24 \"Christmas\"",
-   "cw": null,
-   "c": "IO8205-300",
-   "r": 200,
-   "b": "Nike",
-   "h": 1
-  },
-  {
-   "d": "2026-12-04",
-   "n": "Nike Sabrina 4 \"Christmas\"",
-   "cw": "Bright Crimson/Black-Electric Green",
-   "c": "IQ0849-600",
-   "r": 155,
-   "b": "Nike",
-   "h": 1
-  },
-  {
-   "d": "2026-12-04",
    "n": "adidas Anthony Edwards 3 \"Dr. Doom\"",
    "cw": "Green/White-Black",
    "c": "HP4158",
@@ -818,6 +629,15 @@
   },
   {
    "d": "2026-12-12",
+   "n": "Nike Caitlin 1 \"Purple Venom\"",
+   "cw": "Purple Venom/Laser Crimson",
+   "c": "IH7423-500",
+   "r": 140,
+   "b": "Nike",
+   "h": 1
+  },
+  {
+   "d": "2026-12-12",
    "n": "Nike Kobe 10 Protro \"UConn\" PE",
    "cw": "White/University Red-Navy",
    "c": "JW6581-100",
@@ -854,12 +674,84 @@
   },
   {
    "d": "2026-12-18",
+   "n": "Nike A'Two \"Christmas\"",
+   "cw": "Bright Crimson/Electric Green-Black",
+   "c": "JF2355-600",
+   "r": 145,
+   "b": "Nike",
+   "h": 1
+  },
+  {
+   "d": "2026-12-18",
    "n": "Nike Air Foamposite Pro \"Dr. Doom\"",
    "cw": "Black/White",
    "c": "HF0794-003",
    "r": 240,
    "b": "Nike",
    "h": 2
+  },
+  {
+   "d": "2026-12-18",
+   "n": "Nike Book 2 \"Christmas\"",
+   "cw": "Bright Crimson/Black-Electric Green",
+   "c": "IO7943-600",
+   "r": 155,
+   "b": "Nike",
+   "h": 1
+  },
+  {
+   "d": "2026-12-18",
+   "n": "Nike Caitlin 1 \"Christmas\"",
+   "cw": "Electric Green/Bright Crimson-Black-Metallic Silver",
+   "c": "JA4289-300",
+   "r": 140,
+   "b": "Nike",
+   "h": 1
+  },
+  {
+   "d": "2026-12-18",
+   "n": "Nike GT Cut 4 \"N7\"",
+   "cw": "Oasis Teal/Anthracite-Laser Orange-Black",
+   "c": "IV5677-300",
+   "r": 210,
+   "b": "Nike",
+   "h": 1
+  },
+  {
+   "d": "2026-12-18",
+   "n": "Nike Giannis Freak 8 \"Christmas\"",
+   "cw": "Bright Crimson/Electric Green-Black",
+   "c": "IQ7391-600",
+   "r": 125,
+   "b": "Nike",
+   "h": 1
+  },
+  {
+   "d": "2026-12-18",
+   "n": "Nike KD 19 \"Christmas\"",
+   "cw": "Electric Green/Bright Crimson-Black",
+   "c": "IO8107-300",
+   "r": 180,
+   "b": "Nike",
+   "h": 1
+  },
+  {
+   "d": "2026-12-18",
+   "n": "Nike LeBron 24 \"Christmas\"",
+   "cw": null,
+   "c": "IO8205-300",
+   "r": 200,
+   "b": "Nike",
+   "h": 1
+  },
+  {
+   "d": "2026-12-18",
+   "n": "Nike Sabrina 4 \"Christmas\"",
+   "cw": "Bright Crimson/Black-Electric Green",
+   "c": "IQ0849-600",
+   "r": 155,
+   "b": "Nike",
+   "h": 1
   },
   {
    "d": "2026-12-19",
@@ -1042,6 +934,15 @@
    "h": 3
   },
   {
+   "d": "2026-12-31",
+   "n": "Jordan Triangle \"Rui Rising\"",
+   "cw": "Sail/Muslin-Beach-Infrared 23",
+   "c": "IV4732-100",
+   "r": 150,
+   "b": "Jordan",
+   "h": 1
+  },
+  {
    "d": "2027-01-02",
    "n": "Air Jordan 8 \"Hornets\"",
    "cw": "Black/New Emerald-Tour Yellow",
@@ -1092,6 +993,15 @@
    "cw": "Black/Varsity Red-Cement Grey-White",
    "c": "IU3188-001",
    "r": null,
+   "b": "Jordan",
+   "h": 1
+  },
+  {
+   "d": "2027-01-16",
+   "n": "Air Jordan 5 GS \"Floridian\"",
+   "cw": "Black/Bright Citrus-Fierce Pink-Ice Blue",
+   "c": "440892-002",
+   "r": 155,
    "b": "Jordan",
    "h": 1
   },
@@ -1292,6 +1202,78 @@
    "r": 230,
    "b": "Jordan",
    "h": 3
+  },
+  {
+   "d": "2027-02-19",
+   "n": "Air Jordan 17 \"College Blue\"",
+   "cw": "White/College Blue-Black",
+   "c": "JA4259-100",
+   "r": 350,
+   "b": "Jordan",
+   "h": 2
+  },
+  {
+   "d": "2027-02-19",
+   "n": "Diana Taurasi x Nike LeBron 9 PE \"Black Court Purple\"",
+   "cw": "Black/Court Purple-Starfish",
+   "c": "JF7374-001",
+   "r": 250,
+   "b": "Nike",
+   "h": 2
+  },
+  {
+   "d": "2027-02-19",
+   "n": "Nike Air Foamposite One \"Phoenix Suns\" 2027",
+   "cw": "Electro Purple/Total Orange-Black",
+   "c": "IQ0159-500",
+   "r": 240,
+   "b": "Nike",
+   "h": 2
+  },
+  {
+   "d": "2027-02-19",
+   "n": "Nike Air Zoom Generation \"LA All-Star\" PE",
+   "cw": "White/Varsity Royal-Varsity Red",
+   "c": "JA6289-101",
+   "r": 190,
+   "b": "Nike",
+   "h": 2
+  },
+  {
+   "d": "2027-02-20",
+   "n": "Air Jordan 7 \"Playoffs\" 2027",
+   "cw": "Black/Dark Smoke Grey-True Red-Eggplant",
+   "c": "JJ5628-001",
+   "r": 215,
+   "b": "Jordan",
+   "h": 2
+  },
+  {
+   "d": "2027-02-20",
+   "n": "Nike Air Force 1 '01 \"Shoe Dog\"",
+   "cw": "White/Metallic Silver-Pear Green",
+   "c": "IX8503-100",
+   "r": null,
+   "b": "Nike",
+   "h": 2
+  },
+  {
+   "d": "2027-02-20",
+   "n": "Nike Kobe 4 Protro \"All-Star\" 2027",
+   "cw": "Varsity Red/White-Atomic Red",
+   "c": "IU7481-600",
+   "r": 190,
+   "b": "Nike",
+   "h": 3
+  },
+  {
+   "d": "2027-02-20",
+   "n": "Nike Kobe 5 Protro \"Mamba vs. Diamondback\"",
+   "cw": "Black/Chile Red-Desert Khaki",
+   "c": "IU7424-001",
+   "r": 200,
+   "b": "Nike",
+   "h": 3
   }
  ],
  "picks": [
@@ -1304,16 +1286,6 @@
    "c": "CT8012-900",
    "v": "wear",
    "why": "A huge holiday run, so resale usually sits near retail. Buy it to wear, don't pay a premium."
-  },
-  {
-   "c": "IO6259-800",
-   "v": "cop",
-   "why": "The Shanghai Fireworks Kobe 8 is a fan favorite back for the first time in years. Expect it to sell through quickly at retail."
-  },
-  {
-   "c": "IQ5700-900",
-   "v": "wait",
-   "why": "Loud multi-color look at a $255 price. Bold AJ11s like this tend to sit, so let it hit sales."
   },
   {
    "c": "IO6262-600",
@@ -1329,11 +1301,6 @@
    "c": "JA7845-800",
    "v": "cop",
    "why": "A player-exclusive style Kobe 3 Protro for Jalen Brunson. Kobe Protros plus a Knicks star should keep demand high."
-  },
-  {
-   "c": "IZ1800-200",
-   "v": "wait",
-   "why": "Tan AJ11 tied to a big themed pack with lots of pairs. Likely to sit near retail, so no need to rush."
   },
   {
    "c": "IF4396-001",
@@ -1364,6 +1331,16 @@
    "c": "JA3588-200",
    "v": "wait",
    "why": "At $355 this is a steep price for an AJ4. Resale on expensive Jordans often lands near or below retail, so let it settle."
+  },
+  {
+   "c": "IV7127-700",
+   "v": "cop",
+   "why": "Kobe 3 Low Protro in Dynamic Yellow at $190. Kobe Protros rarely sit, so retail is a good price."
+  },
+  {
+   "c": "IU7481-600",
+   "v": "cop",
+   "why": "All-Star Kobe 4 Protro at $190. Kobe Protros rarely sit and All-Star colorways draw extra demand. It is further out, on Feb 20."
   }
  ]
 }
