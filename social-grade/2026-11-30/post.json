@@ -1,0 +1,82 @@
+{
+ "date": "2026-11-30",
+ "game": "pokemon",
+ "post": true,
+ "first": "This $11 Pokémon card sells for ??? in a PSA 10 👀 Guess before you swipe",
+ "caption": "This $11 Pokémon card sells for ??? in a PSA 10 👀 Guess before you swipe\n\nGuess the PSA 10 price of all 4 cheap Pokémon cards, then swipe for the answers. How close were you? 👇\n\nAnswers (no peeking 🙈):\n#1 Scizor 205/197 (Obsidian Flames): $10.85 raw → $400 PSA 10 (37×)\n#2 Electivire GG08/GG70 (Crown Zenith: Galarian Gallery): $8.59 raw → $310 PSA 10 (36×)\n#3 Pyroar 200/193 (Paldea Evolved): $14.15 raw → $214 PSA 10 (15×)\n#4 Mimikyu VMAX 069/172 (Brilliant Stars): $14.58 raw → $182 PSA 10 (13×)\n\nPSA 10 = median eBay sold price over the last 60 days. Raw = TCGplayer market price. Not every card grades a 10, so check centering first (free centering tool at market.driveyourstyle.net).\n\n🛒 eBay links for all 4 (affiliate links): market.driveyourstyle.net/social-grade (link in bio)\n\n#pokemon #pokemoncards #pokemontcg #psa #psagrading #cardgrading #tcg",
+ "caption_tiktok": "Guess the PSA 10 👀 This $11 Pokémon card sells for how much graded? Comment your guess before the reveal 👇 eBay links for all 4 in bio #pokemon #pokemoncards #pokemontcg #psa #psagrading #cardgrading #tcg",
+ "short_title": "Guess the PSA 10 price 👀 This $11 Pokémon card sells for how much? #pokemon",
+ "slides": [
+  "https://market.driveyourstyle.net/social-grade/2026-11-30/slide-1.jpg",
+  "https://market.driveyourstyle.net/social-grade/2026-11-30/slide-2.jpg",
+  "https://market.driveyourstyle.net/social-grade/2026-11-30/slide-3.jpg",
+  "https://market.driveyourstyle.net/social-grade/2026-11-30/slide-4.jpg",
+  "https://market.driveyourstyle.net/social-grade/2026-11-30/slide-5.jpg",
+  "https://market.driveyourstyle.net/social-grade/2026-11-30/slide-6.jpg",
+  "https://market.driveyourstyle.net/social-grade/2026-11-30/slide-7.jpg",
+  "https://market.driveyourstyle.net/social-grade/2026-11-30/slide-8.jpg",
+  "https://market.driveyourstyle.net/social-grade/2026-11-30/slide-9.jpg",
+  "https://market.driveyourstyle.net/social-grade/2026-11-30/slide-10.jpg"
+ ],
+ "slides_tiktok": [
+  "https://market.driveyourstyle.net/social-grade/2026-11-30/tt-1.jpg",
+  "https://market.driveyourstyle.net/social-grade/2026-11-30/tt-2.jpg",
+  "https://market.driveyourstyle.net/social-grade/2026-11-30/tt-3.jpg",
+  "https://market.driveyourstyle.net/social-grade/2026-11-30/tt-4.jpg",
+  "https://market.driveyourstyle.net/social-grade/2026-11-30/tt-5.jpg",
+  "https://market.driveyourstyle.net/social-grade/2026-11-30/tt-6.jpg",
+  "https://market.driveyourstyle.net/social-grade/2026-11-30/tt-7.jpg",
+  "https://market.driveyourstyle.net/social-grade/2026-11-30/tt-8.jpg",
+  "https://market.driveyourstyle.net/social-grade/2026-11-30/tt-9.jpg",
+  "https://market.driveyourstyle.net/social-grade/2026-11-30/tt-10.jpg"
+ ],
+ "slides_reveal": [
+  "https://market.driveyourstyle.net/social-grade/2026-11-30/slide-1.jpg",
+  "https://market.driveyourstyle.net/social-grade/2026-11-30/slide-3.jpg",
+  "https://market.driveyourstyle.net/social-grade/2026-11-30/slide-5.jpg",
+  "https://market.driveyourstyle.net/social-grade/2026-11-30/slide-7.jpg",
+  "https://market.driveyourstyle.net/social-grade/2026-11-30/slide-9.jpg",
+  "https://market.driveyourstyle.net/social-grade/2026-11-30/slide-10.jpg"
+ ],
+ "story": "https://market.driveyourstyle.net/social-grade/2026-11-30/tt-1.jpg",
+ "short": "https://market.driveyourstyle.net/social-grade/2026-11-30/short.mp4",
+ "cards": [
+  {
+   "id": 509952,
+   "name": "Scizor",
+   "no": "205/197",
+   "raw": 10.85,
+   "p10": 400.0,
+   "sold": "10",
+   "days": 30
+  },
+  {
+   "id": 478025,
+   "name": "Electivire",
+   "no": "GG08/GG70",
+   "raw": 8.59,
+   "p10": 310.0,
+   "sold": "11",
+   "days": 60
+  },
+  {
+   "id": 497603,
+   "name": "Pyroar",
+   "no": "200/193",
+   "raw": 14.15,
+   "p10": 213.6,
+   "sold": "3",
+   "days": 60
+  },
+  {
+   "id": 263785,
+   "name": "Mimikyu VMAX",
+   "no": "069/172",
+   "raw": 14.58,
+   "p10": 182.5,
+   "sold": "7",
+   "days": 30
+  }
+ ],
+ "page": "https://market.driveyourstyle.net/social-grade/2026-11-30/"
+}

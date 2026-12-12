@@ -1,0 +1,88 @@
+{
+ "date": "2026-11-29",
+ "game": "pokemon",
+ "theme": "jumps",
+ "cards": [
+  {
+   "id": 654596,
+   "name": "Inteleon - 002",
+   "set": "Mega Evolution Promo",
+   "gid": 24451,
+   "game": "pokemon",
+   "now": 1282,
+   "old": 1000,
+   "pct": 28.2,
+   "rarity": "Promo"
+  },
+  {
+   "id": 717605,
+   "name": "Mew ex - 152/128",
+   "set": "30th Celebration",
+   "gid": 24722,
+   "game": "pokemon",
+   "now": 7152,
+   "old": 5623,
+   "pct": 27.2,
+   "rarity": "Special Illustration Rare"
+  },
+  {
+   "id": 717610,
+   "name": "Gengar ex - 154/128",
+   "set": "30th Celebration",
+   "gid": 24722,
+   "game": "pokemon",
+   "now": 5630,
+   "old": 4668,
+   "pct": 20.6,
+   "rarity": "Special Illustration Rare"
+  },
+  {
+   "id": 714372,
+   "name": "Charizard",
+   "set": "30th Celebration Classic Collection",
+   "gid": 24837,
+   "game": "pokemon",
+   "now": 12566,
+   "old": 10446,
+   "pct": 20.3,
+   "rarity": "Classic Collection"
+  },
+  {
+   "id": 589984,
+   "name": "Latias ex - 220/191",
+   "set": "Surging Sparks",
+   "gid": 23651,
+   "game": "pokemon",
+   "now": 1312,
+   "old": 1125,
+   "pct": 16.6,
+   "rarity": "Ultra Rare"
+  }
+ ],
+ "card": {
+  "id": 654596,
+  "name": "Inteleon - 002",
+  "set": "Mega Evolution Promo",
+  "gid": 24451,
+  "game": "pokemon",
+  "now": 1282,
+  "old": 1000,
+  "pct": 28.2,
+  "rarity": "Promo"
+ },
+ "caption": "This Pokémon card jumped 28% this week 📈 Can you guess it before #1?\nPrices: TCGplayer market\n\n1. Inteleon - 002 (Mega Evolution Promo): $12.82, up 28%\n2. Mew ex (30th Celebration): $71.52, up 27%\n3. Gengar ex (30th Celebration): $56.30, up 21%\n4. Charizard (30th Celebration Classic Collection): $125.66, up 20%\n5. Latias ex (Surging Sparks): $13.12, up 17%\n\nWhich one would you buy? 👇 Check your Pokémon cards free at market.driveyourstyle.net (link in bio)\n\n#pokemon #pokemoncards #pokemontcg #cardcollecting #tcg",
+ "slides": [
+  "https://market.driveyourstyle.net/social-daily/2026-11-29/slide-1.jpg",
+  "https://market.driveyourstyle.net/social-daily/2026-11-29/slide-2.jpg",
+  "https://market.driveyourstyle.net/social-daily/2026-11-29/slide-3.jpg",
+  "https://market.driveyourstyle.net/social-daily/2026-11-29/slide-4.jpg",
+  "https://market.driveyourstyle.net/social-daily/2026-11-29/slide-5.jpg",
+  "https://market.driveyourstyle.net/social-daily/2026-11-29/slide-6.jpg",
+  "https://market.driveyourstyle.net/social-daily/2026-11-29/slide-7.jpg"
+ ],
+ "short": "https://market.driveyourstyle.net/social-daily/2026-11-29/short.mp4",
+ "short_title": "This Pokémon card jumped 28% this week 📈 Can you guess it before #1? #pokemon",
+ "title": "Pokémon card up 28% 👀 Guess it",
+ "voice": "af_heart",
+ "seconds": 22.5
+}
