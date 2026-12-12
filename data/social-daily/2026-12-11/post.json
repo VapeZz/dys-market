@@ -1,0 +1,88 @@
+{
+ "date": "2026-12-11",
+ "game": "pokemon",
+ "theme": "jumps",
+ "cards": [
+  {
+   "id": 694688,
+   "name": "Goodra - 077",
+   "set": "Mega Evolution Promo",
+   "gid": 24451,
+   "game": "pokemon",
+   "now": 2026,
+   "old": 1101,
+   "pct": 84.0,
+   "rarity": "Promo"
+  },
+  {
+   "id": 705526,
+   "name": "Primarina - 020/084 (What's Your Favorite Stamp)",
+   "set": "Miscellaneous Cards & Products",
+   "gid": 2374,
+   "game": "pokemon",
+   "now": 6505,
+   "old": 4811,
+   "pct": 35.2,
+   "rarity": "Rare"
+  },
+  {
+   "id": 83891,
+   "name": "Blastoise",
+   "set": "POP Series 3",
+   "gid": 1442,
+   "game": "pokemon",
+   "now": 15565,
+   "old": 12502,
+   "pct": 24.5,
+   "rarity": "Rare"
+  },
+  {
+   "id": 191901,
+   "name": "Alolan Vulpix - 21/145 (Build-A-Bear Workshop Exclusive)",
+   "set": "Miscellaneous Cards & Products",
+   "gid": 2374,
+   "game": "pokemon",
+   "now": 13299,
+   "old": 11000,
+   "pct": 20.9,
+   "rarity": "Promo"
+  },
+  {
+   "id": 632985,
+   "name": "Shaymin - 185/182",
+   "set": "Destined Rivals",
+   "gid": 24269,
+   "game": "pokemon",
+   "now": 1071,
+   "old": 902,
+   "pct": 18.7,
+   "rarity": "Illustration Rare"
+  }
+ ],
+ "card": {
+  "id": 694688,
+  "name": "Goodra - 077",
+  "set": "Mega Evolution Promo",
+  "gid": 24451,
+  "game": "pokemon",
+  "now": 2026,
+  "old": 1101,
+  "pct": 84.0,
+  "rarity": "Promo"
+ },
+ "caption": "This Pokémon card jumped 84% this week 📈 Can you guess it before #1?\nPrices: TCGplayer market\n\n1. Goodra - 077 (Mega Evolution Promo): $20.26, up 84%\n2. Primarina - 020/084 (What's Your Favorite Stamp) (Miscellaneous Cards & Products): $65.05, up 35%\n3. Blastoise (POP Series 3): $155.65, up 24%\n4. Alolan Vulpix - 21/145 (Build-A-Bear Workshop Exclusive) (Miscellaneous Cards & Products): $132.99, up 21%\n5. Shaymin (Destined Rivals): $10.71, up 19%\n\nWhich one would you buy? 👇 Check your Pokémon cards free at market.driveyourstyle.net (link in bio)\n\n#pokemon #pokemoncards #pokemontcg #cardcollecting #tcg",
+ "slides": [
+  "https://market.driveyourstyle.net/social-daily/2026-12-11/slide-1.jpg",
+  "https://market.driveyourstyle.net/social-daily/2026-12-11/slide-2.jpg",
+  "https://market.driveyourstyle.net/social-daily/2026-12-11/slide-3.jpg",
+  "https://market.driveyourstyle.net/social-daily/2026-12-11/slide-4.jpg",
+  "https://market.driveyourstyle.net/social-daily/2026-12-11/slide-5.jpg",
+  "https://market.driveyourstyle.net/social-daily/2026-12-11/slide-6.jpg",
+  "https://market.driveyourstyle.net/social-daily/2026-12-11/slide-7.jpg"
+ ],
+ "short": "https://market.driveyourstyle.net/social-daily/2026-12-11/short.mp4",
+ "short_title": "This Pokémon card jumped 84% this week 📈 Can you guess it before #1? #pokemon",
+ "title": "Pokémon card up 84% 👀 Guess it",
+ "voice": "af_heart",
+ "seconds": 22.0
+}

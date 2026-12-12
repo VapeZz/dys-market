@@ -1,0 +1,88 @@
+{
+ "date": "2026-12-03",
+ "game": "pokemon",
+ "theme": "dip",
+ "cards": [
+  {
+   "id": 717607,
+   "name": "Mew - R/RGB",
+   "set": "30th Celebration",
+   "gid": 24722,
+   "game": "pokemon",
+   "now": 337977,
+   "old": 431644,
+   "pct": -21.7,
+   "rarity": "RGB Rare"
+  },
+  {
+   "id": 717609,
+   "name": "Mew - B/RGB",
+   "set": "30th Celebration",
+   "gid": 24722,
+   "game": "pokemon",
+   "now": 337827,
+   "old": 427629,
+   "pct": -21.0,
+   "rarity": "RGB Rare"
+  },
+  {
+   "id": 560408,
+   "name": "Powerglass - 097/064",
+   "set": "Shrouded Fable",
+   "gid": 23529,
+   "game": "pokemon",
+   "now": 1456,
+   "old": 1670,
+   "pct": -12.8,
+   "rarity": "Hyper Rare"
+  },
+  {
+   "id": 642618,
+   "name": "Zekrom ex - 166/086",
+   "set": "Black Bolt",
+   "gid": 24325,
+   "game": "pokemon",
+   "now": 18854,
+   "old": 21401,
+   "pct": -11.9,
+   "rarity": "Special Illustration Rare"
+  },
+  {
+   "id": 642204,
+   "name": "Leavanny - 089/086",
+   "set": "White Flare",
+   "gid": 24326,
+   "game": "pokemon",
+   "now": 2715,
+   "old": 3044,
+   "pct": -10.8,
+   "rarity": "Illustration Rare"
+  }
+ ],
+ "card": {
+  "id": 717607,
+  "name": "Mew - R/RGB",
+  "set": "30th Celebration",
+  "gid": 24722,
+  "game": "pokemon",
+  "now": 337977,
+  "old": 431644,
+  "pct": -21.7,
+  "rarity": "RGB Rare"
+ },
+ "caption": "This Pokémon card dropped 22% this week 📉 Buy the dip?\nPrices: TCGplayer market\n\n1. Mew - R/RGB (30th Celebration): $3,379.77, down 22%\n2. Mew - B/RGB (30th Celebration): $3,378.27, down 21%\n3. Powerglass (Shrouded Fable): $14.56, down 13%\n4. Zekrom ex (Black Bolt): $188.54, down 12%\n5. Leavanny (White Flare): $27.15, down 11%\n\nWhich one would you buy? 👇 Check your Pokémon cards free at market.driveyourstyle.net (link in bio)\n\n#pokemon #pokemoncards #pokemontcg #cardcollecting #tcg",
+ "slides": [
+  "https://market.driveyourstyle.net/social-daily/2026-12-03/slide-1.jpg",
+  "https://market.driveyourstyle.net/social-daily/2026-12-03/slide-2.jpg",
+  "https://market.driveyourstyle.net/social-daily/2026-12-03/slide-3.jpg",
+  "https://market.driveyourstyle.net/social-daily/2026-12-03/slide-4.jpg",
+  "https://market.driveyourstyle.net/social-daily/2026-12-03/slide-5.jpg",
+  "https://market.driveyourstyle.net/social-daily/2026-12-03/slide-6.jpg",
+  "https://market.driveyourstyle.net/social-daily/2026-12-03/slide-7.jpg"
+ ],
+ "short": "https://market.driveyourstyle.net/social-daily/2026-12-03/short.mp4",
+ "short_title": "This Pokémon card dropped 22% this week 📉 Buy the dip? #pokemon",
+ "title": "Pokémon card down 22% 👀 Guess it",
+ "voice": "af_heart",
+ "seconds": 23.8
+}
