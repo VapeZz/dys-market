@@ -1,6 +1,5 @@
 {
  "releases": {
-  "dragon-ball-fusion-world|Reach the God": "2026-12-11",
   "dragon-ball-fusion-world|Starter Deck 13: The Saiyan Raised on Earth": "2027-01-22",
   "dragon-ball-fusion-world|Starter Deck 14: The Prince of Saiyan": "2027-01-22",
   "dragon-ball-fusion-world|Story Booster 02": "2027-01-15",
@@ -12,9 +11,10 @@
   "palworld|BP03: Eternal Ascent": "2027-01-29",
   "palworld|TD03: Eternal Ascent Red\u2022Green": "2026-12-18",
   "palworld|TD04: Eternal Ascent Blue\u2022Purple": "2026-12-18",
+  "pokemon|ME07: Flowing Fists": "2027-02-06",
   "riftbound|Legacy": "2027-01-29",
-  "union-arena|UE25BT: My Hero Academia Special Booster": "2026-12-11",
   "union-arena|UE26BT: GURREN LAGANN": "2027-01-22",
+  "union-arena|UE27ST: Umamusume: Pretty Derby Starter Deck": "2027-02-05",
   "yugioh|Immortal Phoenix": "2027-01-29"
  },
  "store": {
@@ -86,7 +86,7 @@
    "available": true,
    "handle": "30th-celebration-knock-out-collection",
    "image": "https://cdn.shopify.com/s/files/1/0733/4635/1331/files/704152_in_1000x1000_199f8b6b-8ec7-484b-ad57-6c2db7cb75f0.jpg?v=1792032056",
-   "price": 19.06,
+   "price": 20.14,
    "title": "30th Celebration Knock Out Collection",
    "type": "Pok\u00e9mon Sealed"
   },
@@ -94,7 +94,7 @@
    "available": true,
    "handle": "mew-r-rgb-holofoil",
    "image": "https://cdn.shopify.com/s/files/1/0733/4635/1331/files/717607_in_1000x1000_71b39e88-7df2-4915-8e84-204bd905b1aa.jpg?v=1792032638",
-   "price": 4180.69,
+   "price": 4106.9,
    "title": "Mew - R/RGB (Holofoil)",
    "type": "Pok\u00e9mon Single"
   },
@@ -659,5 +659,5 @@
    "type": "Collectible"
   }
  },
- "updated": "2026-12-11T21:53:28Z"
+ "updated": "2026-12-12T11:49:55Z"
 }
