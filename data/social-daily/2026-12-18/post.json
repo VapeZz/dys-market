@@ -1,0 +1,88 @@
+{
+ "date": "2026-12-18",
+ "game": "pokemon",
+ "theme": "jumps",
+ "cards": [
+  {
+   "id": 542682,
+   "name": "Neo Upper Energy",
+   "set": "Temporal Forces",
+   "gid": 23381,
+   "game": "pokemon",
+   "now": 1252,
+   "old": 1008,
+   "pct": 24.2,
+   "rarity": "ACE SPEC Rare"
+  },
+  {
+   "id": 90618,
+   "name": "Wobbuffet",
+   "set": "POP Series 4",
+   "gid": 1452,
+   "game": "pokemon",
+   "now": 1736,
+   "old": 1488,
+   "pct": 16.7,
+   "rarity": "Common"
+  },
+  {
+   "id": 88533,
+   "name": "Raikou",
+   "set": "POP Series 2",
+   "gid": 1447,
+   "game": "pokemon",
+   "now": 3622,
+   "old": 3147,
+   "pct": 15.1,
+   "rarity": "Rare"
+  },
+  {
+   "id": 542885,
+   "name": "Grotle - 164/162",
+   "set": "Temporal Forces",
+   "gid": 23381,
+   "game": "pokemon",
+   "now": 1675,
+   "old": 1462,
+   "pct": 14.6,
+   "rarity": "Illustration Rare"
+  },
+  {
+   "id": 684395,
+   "name": "Jacinthe - 122/088",
+   "set": "Perfect Order",
+   "gid": 24587,
+   "game": "pokemon",
+   "now": 1877,
+   "old": 1677,
+   "pct": 11.9,
+   "rarity": "Special Illustration Rare"
+  }
+ ],
+ "card": {
+  "id": 542682,
+  "name": "Neo Upper Energy",
+  "set": "Temporal Forces",
+  "gid": 23381,
+  "game": "pokemon",
+  "now": 1252,
+  "old": 1008,
+  "pct": 24.2,
+  "rarity": "ACE SPEC Rare"
+ },
+ "caption": "This Pokémon card jumped 24% this week 📈 Can you guess it before #1?\nPrices: TCGplayer market\n\n1. Neo Upper Energy (Temporal Forces): $12.52, up 24%\n2. Wobbuffet (POP Series 4): $17.36, up 17%\n3. Raikou (POP Series 2): $36.22, up 15%\n4. Grotle (Temporal Forces): $16.75, up 15%\n5. Jacinthe (Perfect Order): $18.77, up 12%\n\nWhich one would you buy? 👇 Check your Pokémon cards free at market.driveyourstyle.net (link in bio)\n\n#pokemon #pokemoncards #pokemontcg #cardcollecting #tcg",
+ "slides": [
+  "https://market.driveyourstyle.net/social-daily/2026-12-18/slide-1.jpg",
+  "https://market.driveyourstyle.net/social-daily/2026-12-18/slide-2.jpg",
+  "https://market.driveyourstyle.net/social-daily/2026-12-18/slide-3.jpg",
+  "https://market.driveyourstyle.net/social-daily/2026-12-18/slide-4.jpg",
+  "https://market.driveyourstyle.net/social-daily/2026-12-18/slide-5.jpg",
+  "https://market.driveyourstyle.net/social-daily/2026-12-18/slide-6.jpg",
+  "https://market.driveyourstyle.net/social-daily/2026-12-18/slide-7.jpg"
+ ],
+ "short": "https://market.driveyourstyle.net/social-daily/2026-12-18/short.mp4",
+ "short_title": "This Pokémon card jumped 24% this week 📈 Can you guess it before #1? #pokemon",
+ "title": "Pokémon card up 24% 👀 Guess it",
+ "voice": "af_heart",
+ "seconds": 21.9
+}
