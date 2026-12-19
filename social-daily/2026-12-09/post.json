@@ -1,0 +1,88 @@
+{
+ "date": "2026-12-09",
+ "game": "pokemon",
+ "theme": "highs",
+ "cards": [
+  {
+   "id": 88226,
+   "name": "Pokemon Fan Club",
+   "set": "POP Series 4",
+   "gid": 1452,
+   "game": "pokemon",
+   "now": 24331,
+   "old": 17695,
+   "pct": 37.5,
+   "rarity": "Uncommon"
+  },
+  {
+   "id": 228812,
+   "name": "Pikachu - SM86 (Build-A-Bear Workshop Exclusive)",
+   "set": "Miscellaneous Cards & Products",
+   "gid": 2374,
+   "game": "pokemon",
+   "now": 11322,
+   "old": 8412,
+   "pct": 34.6,
+   "rarity": "Promo"
+  },
+  {
+   "id": 610369,
+   "name": "Flareon ex - 014/131",
+   "set": "Prismatic Evolutions",
+   "gid": 23821,
+   "game": "pokemon",
+   "now": 565,
+   "old": 432,
+   "pct": 30.8,
+   "rarity": "Double Rare"
+  },
+  {
+   "id": 713261,
+   "name": "Nidorina - 101 (30th Celebration) (Pokemon Center Exclusive)",
+   "set": "Mega Evolution Promo",
+   "gid": 24451,
+   "game": "pokemon",
+   "now": 7293,
+   "old": 5729,
+   "pct": 27.3,
+   "rarity": "Promo"
+  },
+  {
+   "id": 705528,
+   "name": "Armarouge (What's Your Favorite Stamp)",
+   "set": "Miscellaneous Cards & Products",
+   "gid": 2374,
+   "game": "pokemon",
+   "now": 10598,
+   "old": 8574,
+   "pct": 23.6,
+   "rarity": "Rare"
+  }
+ ],
+ "card": {
+  "id": 88226,
+  "name": "Pokemon Fan Club",
+  "set": "POP Series 4",
+  "gid": 1452,
+  "game": "pokemon",
+  "now": 24331,
+  "old": 17695,
+  "pct": 37.5,
+  "rarity": "Uncommon"
+ },
+ "caption": "This Pokémon card just hit a new high, up 38% this week 🚀 Can you guess it?\nPrices: TCGplayer market\n\n1. Pokemon Fan Club (POP Series 4): $243.31, up 38%\n2. Pikachu - SM86 (Build-A-Bear Workshop Exclusive) (Miscellaneous Cards & Products): $113.22, up 35%\n3. Flareon ex (Prismatic Evolutions): $5.65, up 31%\n4. Nidorina - 101 (30th Celebration) (Pokemon Center Exclusive) (Mega Evolution Promo): $72.93, up 27%\n5. Armarouge (What's Your Favorite Stamp) (Miscellaneous Cards & Products): $105.98, up 24%\n\nWhich one would you buy? 👇 Check your Pokémon cards free at market.driveyourstyle.net (link in bio)\n\n#pokemon #pokemoncards #pokemontcg #cardcollecting #tcg",
+ "slides": [
+  "https://market.driveyourstyle.net/social-daily/2026-12-09/slide-1.jpg",
+  "https://market.driveyourstyle.net/social-daily/2026-12-09/slide-2.jpg",
+  "https://market.driveyourstyle.net/social-daily/2026-12-09/slide-3.jpg",
+  "https://market.driveyourstyle.net/social-daily/2026-12-09/slide-4.jpg",
+  "https://market.driveyourstyle.net/social-daily/2026-12-09/slide-5.jpg",
+  "https://market.driveyourstyle.net/social-daily/2026-12-09/slide-6.jpg",
+  "https://market.driveyourstyle.net/social-daily/2026-12-09/slide-7.jpg"
+ ],
+ "short": "https://market.driveyourstyle.net/social-daily/2026-12-09/short.mp4",
+ "short_title": "This Pokémon card just hit a new high, up 38% this week 🚀 Can you guess it? #pokemon",
+ "title": "Pokémon card up 38% 👀 Guess it",
+ "voice": "af_heart",
+ "seconds": 23.8
+}
