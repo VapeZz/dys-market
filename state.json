@@ -4,18 +4,18 @@
   "dragon-ball-fusion-world|Starter Deck 14: The Prince of Saiyan": "2027-01-22",
   "dragon-ball-fusion-world|Story Booster 02": "2027-01-15",
   "gundam|Blazing Fist": "2027-01-29",
+  "gundam|Cosmic Crisis": "2027-02-26",
   "lorcana|Into the Inkdark": "2027-02-05",
   "one-piece|EB06: Extra Booster East Blue": "2027-01-29",
-  "one-piece|ST-37: Starter Deck 37 The Desert Princess and the Pirates": "2026-12-18",
-  "one-piece|ST-38: Starter Deck 38 Baroque Works": "2026-12-18",
+  "one-piece|OP19: Come In, World": "2027-03-05",
   "palworld|BP03: Eternal Ascent": "2027-01-29",
-  "palworld|TD03: Eternal Ascent Red\u2022Green": "2026-12-18",
-  "palworld|TD04: Eternal Ascent Blue\u2022Purple": "2026-12-18",
   "pokemon|ME07: Flowing Fists": "2027-02-06",
   "riftbound|Legacy": "2027-01-29",
   "union-arena|UE26BT: GURREN LAGANN": "2027-01-22",
+  "union-arena|UE27BT: Umamusume: Pretty Derby": "2027-02-12",
   "union-arena|UE27ST: Umamusume: Pretty Derby Starter Deck": "2027-02-05",
-  "yugioh|Immortal Phoenix": "2027-01-29"
+  "yugioh|Immortal Phoenix": "2027-01-29",
+  "yugioh|Structure Deck: HERO Force (All Foil Edition)": "2027-02-26"
  },
  "store": {
   "15419928641763": {
@@ -659,5 +659,5 @@
    "type": "Collectible"
   }
  },
- "updated": "2026-12-19T01:13:29Z"
+ "updated": "2026-12-19T06:55:32Z"
 }
