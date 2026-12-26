@@ -1,0 +1,226 @@
+{
+ "date": "2026-12-05",
+ "game": "pokemon",
+ "set": "Blister Exclusives",
+ "set_id": 2289,
+ "cards": [
+  {
+   "id": 691978,
+   "name": "Rayquaza - 003/017 (2006)",
+   "full": "Rayquaza - 003/017 (2006)",
+   "no": "003/017",
+   "rarity": "Rare",
+   "now": 20817,
+   "pct": 1.1
+  },
+  {
+   "id": 145866,
+   "name": "Rayquaza - 11/20 (Dragon Vault)",
+   "full": "Rayquaza - 11/20 (Dragon Vault)",
+   "no": "011/020",
+   "rarity": "Promo",
+   "now": 13753,
+   "pct": 42.5
+  },
+  {
+   "id": 220118,
+   "name": "Raichu - 40/99 (Cosmos Holo)",
+   "full": "Raichu - 40/99 (Cosmos Holo)",
+   "no": "040/099",
+   "rarity": "Promo",
+   "now": 12175,
+   "pct": 0.0
+  },
+  {
+   "id": 264837,
+   "name": "Ninetales - 7/123 (Cracked Ice)",
+   "full": "Ninetales - 7/123 (Cracked Ice)",
+   "no": "007/123",
+   "rarity": "Promo",
+   "now": 11299,
+   "pct": 0.0
+  },
+  {
+   "id": 145864,
+   "name": "Latias - 9/20 (Dragon Vault)",
+   "full": "Latias - 9/20 (Dragon Vault)",
+   "no": "009/020",
+   "rarity": "Promo",
+   "now": 7349,
+   "pct": 0.0
+  },
+  {
+   "id": 220119,
+   "name": "Charizard - 20/149 (Cosmos Holo)",
+   "full": "Charizard - 20/149 (Cosmos Holo)",
+   "no": "020/149",
+   "rarity": "Promo",
+   "now": 6888,
+   "pct": 3.4
+  },
+  {
+   "id": 250573,
+   "name": "Gyarados - 33/147 (Cosmos Holo)",
+   "full": "Gyarados - 33/147 (Cosmos Holo)",
+   "no": "033/147",
+   "rarity": "Promo",
+   "now": 6707,
+   "pct": 6.0
+  },
+  {
+   "id": 221300,
+   "name": "Electivire - 54/149 (Cosmos Holo)",
+   "full": "Electivire - 54/149 (Cosmos Holo)",
+   "no": "054/149",
+   "rarity": "Promo",
+   "now": 5974,
+   "pct": 0.0
+  },
+  {
+   "id": 153312,
+   "name": "Dragonite - 83/116 (Cosmos Holo)",
+   "full": "Dragonite - 83/116 (Cosmos Holo)",
+   "no": "083/116",
+   "rarity": "Promo",
+   "now": 5689,
+   "pct": 0.0
+  },
+  {
+   "id": 245918,
+   "name": "Steelix - 125/214 (Cosmos Holo)",
+   "full": "Steelix - 125/214 (Cosmos Holo)",
+   "no": "125/214",
+   "rarity": "Promo",
+   "now": 5350,
+   "pct": 0.0
+  },
+  {
+   "id": 180722,
+   "name": "Gyarados - 24/124 (Cosmos Holo)",
+   "full": "Gyarados - 24/124 (Cosmos Holo)",
+   "no": "024/124",
+   "rarity": "Promo",
+   "now": 5168,
+   "pct": 0.0
+  },
+  {
+   "id": 228537,
+   "name": "Giratina - 97/214 (Cosmos Holo)",
+   "full": "Giratina - 97/214 (Cosmos Holo)",
+   "no": "097/214",
+   "rarity": "Promo",
+   "now": 4731,
+   "pct": 3.4
+  },
+  {
+   "id": 145867,
+   "name": "Haxorus - 16/20 (Dragon Vault)",
+   "full": "Haxorus - 16/20 (Dragon Vault)",
+   "no": "016/020",
+   "rarity": "Promo",
+   "now": 4490,
+   "pct": -2.2
+  },
+  {
+   "id": 229578,
+   "name": "Umbreon - 120/214 (Cosmos Holo)",
+   "full": "Umbreon - 120/214 (Cosmos Holo)",
+   "no": "120/214",
+   "rarity": "Promo",
+   "now": 4463,
+   "pct": 4.1
+  },
+  {
+   "id": 145865,
+   "name": "Latios - 10/20 (Dragon Vault)",
+   "full": "Latios - 10/20 (Dragon Vault)",
+   "no": "010/020",
+   "rarity": "Promo",
+   "now": 4322,
+   "pct": 0.0
+  },
+  {
+   "id": 233835,
+   "name": "Dragonite - 5/20 (Dragon Vault)",
+   "full": "Dragonite - 5/20 (Dragon Vault)",
+   "no": "005/020",
+   "rarity": "Promo",
+   "now": 4122,
+   "pct": -1.7
+  },
+  {
+   "id": 220183,
+   "name": "Luxray - 46/99 (Cracked Ice Holo)",
+   "full": "Luxray - 46/99 (Cracked Ice Holo)",
+   "no": "046/099",
+   "rarity": "Promo",
+   "now": 3842,
+   "pct": 1.6
+  },
+  {
+   "id": 227093,
+   "name": "Scizor - 94/149 (Cosmos Holo)",
+   "full": "Scizor - 94/149 (Cosmos Holo)",
+   "no": "094/149",
+   "rarity": "Promo",
+   "now": 3675,
+   "pct": 0.0
+  },
+  {
+   "id": 165634,
+   "name": "Blastoise - 16/101 (Cosmos Holo)",
+   "full": "Blastoise - 16/101 (Cosmos Holo)",
+   "no": "016/101",
+   "rarity": "Promo",
+   "now": 3515,
+   "pct": 0.0
+  },
+  {
+   "id": 234309,
+   "name": "Shinx - 43/99 (Cracked Ice Holo)",
+   "full": "Shinx - 43/99 (Cracked Ice Holo)",
+   "no": "043/099",
+   "rarity": "Promo",
+   "now": 3304,
+   "pct": 2.2
+  }
+ ],
+ "caption": "Top 20 Blister Exclusives cards ranked by price 💎 #1 is a $208 card. Can you guess it?\nPrices: TCGplayer market, Dec 5\n\n20. Shinx - 43/99 (Cracked Ice Holo) (Promo): $33.04\n19. Blastoise - 16/101 (Cosmos Holo) (Promo): $35.15\n18. Scizor - 94/149 (Cosmos Holo) (Promo): $36.75\n17. Luxray - 46/99 (Cracked Ice Holo) (Promo): $38.42\n16. Dragonite - 5/20 (Dragon Vault) (Promo): $41.22\n15. Latios - 10/20 (Dragon Vault) (Promo): $43.22\n14. Umbreon - 120/214 (Cosmos Holo) (Promo): $44.63\n13. Haxorus - 16/20 (Dragon Vault) (Promo): $44.90\n12. Giratina - 97/214 (Cosmos Holo) (Promo): $47.31\n11. Gyarados - 24/124 (Cosmos Holo) (Promo): $51.68\n10. Steelix - 125/214 (Cosmos Holo) (Promo): $53.50\n9. Dragonite - 83/116 (Cosmos Holo) (Promo): $56.89\n8. Electivire - 54/149 (Cosmos Holo) (Promo): $59.74\n7. Gyarados - 33/147 (Cosmos Holo) (Promo): $67.07\n6. Charizard - 20/149 (Cosmos Holo) (Promo): $68.88\n5. Latias - 9/20 (Dragon Vault) (Promo): $73.49\n4. Ninetales - 7/123 (Cracked Ice) (Promo): $112.99\n3. Raichu - 40/99 (Cosmos Holo) (Promo): $121.75\n2. Rayquaza - 11/20 (Dragon Vault) (Promo): $137.53\n1. Rayquaza - 003/017 (2006) (Rare): $208.17\n\nWhich one did you pull? 👇 Check your Pokémon cards free at market.driveyourstyle.net (link in bio)\n\n#pokemon #pokemoncards #pokemontcg #blisterexclusives #cardcollecting #tcg",
+ "slides": [
+  "https://market.driveyourstyle.net/social-rank/2026-12-05/slide-1.jpg",
+  "https://market.driveyourstyle.net/social-rank/2026-12-05/slide-2.jpg",
+  "https://market.driveyourstyle.net/social-rank/2026-12-05/slide-3.jpg",
+  "https://market.driveyourstyle.net/social-rank/2026-12-05/slide-4.jpg",
+  "https://market.driveyourstyle.net/social-rank/2026-12-05/slide-5.jpg",
+  "https://market.driveyourstyle.net/social-rank/2026-12-05/slide-6.jpg",
+  "https://market.driveyourstyle.net/social-rank/2026-12-05/slide-7.jpg",
+  "https://market.driveyourstyle.net/social-rank/2026-12-05/slide-8.jpg",
+  "https://market.driveyourstyle.net/social-rank/2026-12-05/slide-9.jpg",
+  "https://market.driveyourstyle.net/social-rank/2026-12-05/slide-10.jpg",
+  "https://market.driveyourstyle.net/social-rank/2026-12-05/slide-11.jpg",
+  "https://market.driveyourstyle.net/social-rank/2026-12-05/slide-12.jpg",
+  "https://market.driveyourstyle.net/social-rank/2026-12-05/slide-13.jpg",
+  "https://market.driveyourstyle.net/social-rank/2026-12-05/slide-14.jpg",
+  "https://market.driveyourstyle.net/social-rank/2026-12-05/slide-15.jpg",
+  "https://market.driveyourstyle.net/social-rank/2026-12-05/slide-16.jpg",
+  "https://market.driveyourstyle.net/social-rank/2026-12-05/slide-17.jpg",
+  "https://market.driveyourstyle.net/social-rank/2026-12-05/slide-18.jpg",
+  "https://market.driveyourstyle.net/social-rank/2026-12-05/slide-19.jpg",
+  "https://market.driveyourstyle.net/social-rank/2026-12-05/slide-20.jpg",
+  "https://market.driveyourstyle.net/social-rank/2026-12-05/slide-21.jpg",
+  "https://market.driveyourstyle.net/social-rank/2026-12-05/slide-22.jpg"
+ ],
+ "caption_link": "Top 20 Blister Exclusives cards ranked by price 💎 #1 is a $208 card. Can you guess it?\nPrices: TCGplayer market, Dec 5\n\n20. Shinx - 43/99 (Cracked Ice Holo) (Promo): $33.04\n19. Blastoise - 16/101 (Cosmos Holo) (Promo): $35.15\n18. Scizor - 94/149 (Cosmos Holo) (Promo): $36.75\n17. Luxray - 46/99 (Cracked Ice Holo) (Promo): $38.42\n16. Dragonite - 5/20 (Dragon Vault) (Promo): $41.22\n15. Latios - 10/20 (Dragon Vault) (Promo): $43.22\n14. Umbreon - 120/214 (Cosmos Holo) (Promo): $44.63\n13. Haxorus - 16/20 (Dragon Vault) (Promo): $44.90\n12. Giratina - 97/214 (Cosmos Holo) (Promo): $47.31\n11. Gyarados - 24/124 (Cosmos Holo) (Promo): $51.68\n10. Steelix - 125/214 (Cosmos Holo) (Promo): $53.50\n9. Dragonite - 83/116 (Cosmos Holo) (Promo): $56.89\n8. Electivire - 54/149 (Cosmos Holo) (Promo): $59.74\n7. Gyarados - 33/147 (Cosmos Holo) (Promo): $67.07\n6. Charizard - 20/149 (Cosmos Holo) (Promo): $68.88\n5. Latias - 9/20 (Dragon Vault) (Promo): $73.49\n4. Ninetales - 7/123 (Cracked Ice) (Promo): $112.99\n3. Raichu - 40/99 (Cosmos Holo) (Promo): $121.75\n2. Rayquaza - 11/20 (Dragon Vault) (Promo): $137.53\n1. Rayquaza - 003/017 (2006) (Rare): $208.17\n\nWhich one did you pull? 👇 Check your Pokémon cards free at https://market.driveyourstyle.net\n\n#pokemon #pokemoncards #pokemontcg #blisterexclusives #cardcollecting #tcg",
+ "short": "https://market.driveyourstyle.net/social-rank/2026-12-05/short.mp4",
+ "short_title": "Top 20 Blister Exclusives cards ranked by price 💎 #1 is $208 #pokemon",
+ "title": "Top 20 Blister Exclusives cards 💎",
+ "yt_tags": [
+  "pokemon",
+  "pokemon cards",
+  "pokemon tcg",
+  "blister exclusives",
+  "card prices",
+  "shorts"
+ ],
+ "seconds": 26.5
+}

@@ -1,0 +1,68 @@
+{
+ "date": "2026-12-01",
+ "game": "pokemon",
+ "post": true,
+ "first": "This $9 Pokémon card sells for ??? in a PSA 10 👀 Guess before you swipe",
+ "caption": "This $9 Pokémon card sells for ??? in a PSA 10 👀 Guess before you swipe\n\nGuess the PSA 10 price of all 3 cheap Pokémon cards, then swipe for the answers. How close were you? 👇\n\nAnswers (no peeking 🙈):\n#1 Houndour 204/197 (Obsidian Flames): $9.40 raw → $156 PSA 10 (17×)\n#2 Lugia V 138/195 (Silver Tempest): $13.34 raw → $220 PSA 10 (16×)\n#3 Articuno 161/159 (Journey Together): $14.12 raw → $200 PSA 10 (14×)\n\nPSA 10 = median eBay sold price over the last 30 days. Raw = TCGplayer market price. Not every card grades a 10, so check centering first (free centering tool at market.driveyourstyle.net).\n\n🛒 eBay links for all 3 (affiliate links): market.driveyourstyle.net/social-grade (link in bio)\n\n#pokemon #pokemoncards #pokemontcg #psa #psagrading #cardgrading #tcg",
+ "caption_tiktok": "Guess the PSA 10 👀 This $9 Pokémon card sells for how much graded? Comment your guess before the reveal 👇 eBay links for all 3 in bio #pokemon #pokemoncards #pokemontcg #psa #psagrading #cardgrading #tcg",
+ "short_title": "Guess the PSA 10 price 👀 This $9 Pokémon card sells for how much? #pokemon",
+ "slides": [
+  "https://market.driveyourstyle.net/social-grade/2026-12-01/slide-1.jpg",
+  "https://market.driveyourstyle.net/social-grade/2026-12-01/slide-2.jpg",
+  "https://market.driveyourstyle.net/social-grade/2026-12-01/slide-3.jpg",
+  "https://market.driveyourstyle.net/social-grade/2026-12-01/slide-4.jpg",
+  "https://market.driveyourstyle.net/social-grade/2026-12-01/slide-5.jpg",
+  "https://market.driveyourstyle.net/social-grade/2026-12-01/slide-6.jpg",
+  "https://market.driveyourstyle.net/social-grade/2026-12-01/slide-7.jpg",
+  "https://market.driveyourstyle.net/social-grade/2026-12-01/slide-8.jpg"
+ ],
+ "slides_tiktok": [
+  "https://market.driveyourstyle.net/social-grade/2026-12-01/tt-1.jpg",
+  "https://market.driveyourstyle.net/social-grade/2026-12-01/tt-2.jpg",
+  "https://market.driveyourstyle.net/social-grade/2026-12-01/tt-3.jpg",
+  "https://market.driveyourstyle.net/social-grade/2026-12-01/tt-4.jpg",
+  "https://market.driveyourstyle.net/social-grade/2026-12-01/tt-5.jpg",
+  "https://market.driveyourstyle.net/social-grade/2026-12-01/tt-6.jpg",
+  "https://market.driveyourstyle.net/social-grade/2026-12-01/tt-7.jpg",
+  "https://market.driveyourstyle.net/social-grade/2026-12-01/tt-8.jpg"
+ ],
+ "slides_reveal": [
+  "https://market.driveyourstyle.net/social-grade/2026-12-01/slide-1.jpg",
+  "https://market.driveyourstyle.net/social-grade/2026-12-01/slide-3.jpg",
+  "https://market.driveyourstyle.net/social-grade/2026-12-01/slide-5.jpg",
+  "https://market.driveyourstyle.net/social-grade/2026-12-01/slide-7.jpg",
+  "https://market.driveyourstyle.net/social-grade/2026-12-01/slide-8.jpg"
+ ],
+ "story": "https://market.driveyourstyle.net/social-grade/2026-12-01/tt-1.jpg",
+ "short": "https://market.driveyourstyle.net/social-grade/2026-12-01/short.mp4",
+ "cards": [
+  {
+   "id": 509951,
+   "name": "Houndour",
+   "no": "204/197",
+   "raw": 9.4,
+   "p10": 156.5,
+   "sold": "5",
+   "days": 30
+  },
+  {
+   "id": 450289,
+   "name": "Lugia V",
+   "no": "138/195",
+   "raw": 13.34,
+   "p10": 220.0,
+   "sold": "25+",
+   "days": 30
+  },
+  {
+   "id": 623588,
+   "name": "Articuno",
+   "no": "161/159",
+   "raw": 14.12,
+   "p10": 200.0,
+   "sold": "25+",
+   "days": 30
+  }
+ ],
+ "page": "https://market.driveyourstyle.net/social-grade/2026-12-01/"
+}

@@ -1,0 +1,88 @@
+{
+ "date": "2026-12-13",
+ "game": "riftbound",
+ "theme": "jumps",
+ "cards": [
+  {
+   "id": 722919,
+   "name": "The Empyrean",
+   "set": "Radiance",
+   "gid": 24819,
+   "game": "riftbound",
+   "now": 695,
+   "old": 348,
+   "pct": 99.7,
+   "rarity": "Uncommon"
+  },
+  {
+   "id": 684490,
+   "name": "Jhin, Murderous Artist (Alternate Art)",
+   "set": "Unleashed",
+   "gid": 24560,
+   "game": "riftbound",
+   "now": 746,
+   "old": 549,
+   "pct": 35.9,
+   "rarity": "Showcase"
+  },
+  {
+   "id": 685001,
+   "name": "Edge of Night (Top 8)",
+   "set": "Riftbound Organized Play Promotional Cards",
+   "gid": 24528,
+   "game": "riftbound",
+   "now": 929,
+   "old": 762,
+   "pct": 21.9,
+   "rarity": "Promo"
+  },
+  {
+   "id": 707646,
+   "name": "Irelia, Fervent (Overnumbered)",
+   "set": "Vendetta",
+   "gid": 24698,
+   "game": "riftbound",
+   "now": 9734,
+   "old": 8509,
+   "pct": 14.4,
+   "rarity": "Showcase"
+  },
+  {
+   "id": 680339,
+   "name": "Lux, Illuminated",
+   "set": "Riftbound Organized Play Promotional Cards",
+   "gid": 24528,
+   "game": "riftbound",
+   "now": 593,
+   "old": 521,
+   "pct": 13.8,
+   "rarity": "Promo"
+  }
+ ],
+ "card": {
+  "id": 722919,
+  "name": "The Empyrean",
+  "set": "Radiance",
+  "gid": 24819,
+  "game": "riftbound",
+  "now": 695,
+  "old": 348,
+  "pct": 99.7,
+  "rarity": "Uncommon"
+ },
+ "caption": "This Riftbound card jumped 100% this week 📈 Can you guess it before #1?\nPrices: TCGplayer market\n\n1. The Empyrean (Radiance): $6.95, up 100%\n2. Jhin, Murderous Artist (Alternate Art) (Unleashed): $7.46, up 36%\n3. Edge of Night (Top 8) (Riftbound Organized Play Promotional Cards): $9.29, up 22%\n4. Irelia, Fervent (Overnumbered) (Vendetta): $97.34, up 14%\n5. Lux, Illuminated (Riftbound Organized Play Promotional Cards): $5.93, up 14%\n\nWhich one would you buy? 👇 Check your Riftbound cards free at market.driveyourstyle.net (link in bio)\n\n#riftbound #leagueoflegends #riftboundtcg #lol #tcg",
+ "slides": [
+  "https://market.driveyourstyle.net/social-daily-other/2026-12-13/slide-1.jpg",
+  "https://market.driveyourstyle.net/social-daily-other/2026-12-13/slide-2.jpg",
+  "https://market.driveyourstyle.net/social-daily-other/2026-12-13/slide-3.jpg",
+  "https://market.driveyourstyle.net/social-daily-other/2026-12-13/slide-4.jpg",
+  "https://market.driveyourstyle.net/social-daily-other/2026-12-13/slide-5.jpg",
+  "https://market.driveyourstyle.net/social-daily-other/2026-12-13/slide-6.jpg",
+  "https://market.driveyourstyle.net/social-daily-other/2026-12-13/slide-7.jpg"
+ ],
+ "short": "https://market.driveyourstyle.net/social-daily-other/2026-12-13/short.mp4",
+ "short_title": "This Riftbound card jumped 100% this week 📈 Can you guess it before #1? #riftbound",
+ "title": "Riftbound card up 100% 👀 Guess it",
+ "voice": "af_heart",
+ "seconds": 18.8
+}
