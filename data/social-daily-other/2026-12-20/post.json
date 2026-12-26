@@ -1,0 +1,88 @@
+{
+ "date": "2026-12-20",
+ "game": "riftbound",
+ "theme": "jumps",
+ "cards": [
+  {
+   "id": 683790,
+   "name": "Baron Nashor",
+   "set": "Unleashed",
+   "gid": 24560,
+   "game": "riftbound",
+   "now": 4905,
+   "old": 3015,
+   "pct": 62.7,
+   "rarity": "Epic"
+  },
+  {
+   "id": 653068,
+   "name": "Showstopper",
+   "set": "Origins",
+   "gid": 24344,
+   "game": "riftbound",
+   "now": 1615,
+   "old": 1039,
+   "pct": 55.4,
+   "rarity": "Epic"
+  },
+  {
+   "id": 684527,
+   "name": "Moonfall",
+   "set": "Unleashed",
+   "gid": 24560,
+   "game": "riftbound",
+   "now": 1408,
+   "old": 1018,
+   "pct": 38.3,
+   "rarity": "Epic"
+  },
+  {
+   "id": 689178,
+   "name": "Annie, Dark Child (Metal) (Prize Wall)",
+   "set": "Riftbound Organized Play Promotional Cards",
+   "gid": 24528,
+   "game": "riftbound",
+   "now": 330924,
+   "old": 270584,
+   "pct": 22.3,
+   "rarity": "Promo"
+  },
+  {
+   "id": 709311,
+   "name": "Chaos Rune (R05a)",
+   "set": "Vendetta",
+   "gid": 24698,
+   "game": "riftbound",
+   "now": 950,
+   "old": 798,
+   "pct": 19.0,
+   "rarity": "Showcase"
+  }
+ ],
+ "card": {
+  "id": 683790,
+  "name": "Baron Nashor",
+  "set": "Unleashed",
+  "gid": 24560,
+  "game": "riftbound",
+  "now": 4905,
+  "old": 3015,
+  "pct": 62.7,
+  "rarity": "Epic"
+ },
+ "caption": "This Riftbound card jumped 63% this week 📈 Can you guess it before #1?\nPrices: TCGplayer market\n\n1. Baron Nashor (Unleashed): $49.05, up 63%\n2. Showstopper (Origins): $16.15, up 55%\n3. Moonfall (Unleashed): $14.08, up 38%\n4. Annie, Dark Child (Metal) (Prize Wall) (Riftbound Organized Play Promotional Cards): $3,309.24, up 22%\n5. Chaos Rune (R05a) (Vendetta): $9.50, up 19%\n\nWhich one would you buy? 👇 Check your Riftbound cards free at market.driveyourstyle.net (link in bio)\n\n#riftbound #leagueoflegends #riftboundtcg #lol #tcg",
+ "slides": [
+  "https://market.driveyourstyle.net/social-daily-other/2026-12-20/slide-1.jpg",
+  "https://market.driveyourstyle.net/social-daily-other/2026-12-20/slide-2.jpg",
+  "https://market.driveyourstyle.net/social-daily-other/2026-12-20/slide-3.jpg",
+  "https://market.driveyourstyle.net/social-daily-other/2026-12-20/slide-4.jpg",
+  "https://market.driveyourstyle.net/social-daily-other/2026-12-20/slide-5.jpg",
+  "https://market.driveyourstyle.net/social-daily-other/2026-12-20/slide-6.jpg",
+  "https://market.driveyourstyle.net/social-daily-other/2026-12-20/slide-7.jpg"
+ ],
+ "short": "https://market.driveyourstyle.net/social-daily-other/2026-12-20/short.mp4",
+ "short_title": "This Riftbound card jumped 63% this week 📈 Can you guess it before #1? #riftbound",
+ "title": "Riftbound card up 63% 👀 Guess it",
+ "voice": "af_heart",
+ "seconds": 18.9
+}
