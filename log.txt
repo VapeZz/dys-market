@@ -1,0 +1,14 @@
+270 sets to check (released since 2025-07-03, upcoming, or new and undated)
+31184 items
+kept 4081 no-photo items from the last audit for sets not checked this time
+5757 cards with no photo of their own; 4480 items still show no photo
+dragon-ball-fusion-world: 1879 items · 79 with no photo · fallbacks: backup 0, sibling 0 · worst sets [('Reach the God Release Event Cards', 76), ('Super Awakening', 2), ('Starter Deck EX: The Flash of Super Awakening', 1)]
+gundam: 1884 items · 13 with no photo · fallbacks: backup 0, sibling 0 · worst sets [('Blazing Fist', 4), ('Freedom Ascension', 3), ('Starter Deck 11: Aquatic Assault', 1), ('Starter Deck 12: Raging Onslaught', 1), ('Starter Deck 13: Silent Barrage', 1), ('Starter Deck 14: Heavy Dominion', 1)]
+lorcana: 2901 items · 0 with no photo · fallbacks: backup 0, sibling 1 · worst sets []
+one-piece: 2867 items · 39 with no photo · fallbacks: backup 0, sibling 185 · worst sets [('EB06: Extra Booster East Blue', 28), ('OP19: Come In, World', 6), ('EB05: Extra Booster One Piece Heroines Edition Vol. 2', 1), ('ST-31: Starter Deck 31 RED Monkey.D.Luffy', 1), ("OP15-EB04: Adventure on Kami's Island", 1), ('EB03: Extra Booster One Piece Heroines Edition', 1)]
+palworld: 773 items · 6 with no photo · fallbacks: backup 0, sibling 2 · worst sets [('BP03: Eternal Ascent', 3), ('BP01: Dawn of Palpagos', 3)]
+pokemon: 5251 items · 53 with no photo · fallbacks: backup 226, sibling 81 · worst sets [('Miscellaneous Cards & Products', 37), ('ME07: Flowing Fists', 7), ('Player Placement Trainer Promos', 4), ('Blister Exclusives', 2), ('ME04: Chaos Rising', 1), ('ME01: Mega Evolution', 1)]
+pokemon-jp: 3364 items · 82 with no photo · fallbacks: backup 0, sibling 25 · worst sets [('Unnumbered Promotional cards', 67), ('MC: Start Deck 100 Battle Collection', 7), ('Gym Challenge', 4), ('M-P Promotional Cards', 1), ('m1L: Mega Brave', 1), ('64 Mario Stadium Best Photo Contest', 1)]
+riftbound: 2508 items · 91 with no photo · fallbacks: backup 0, sibling 48 · worst sets [('Riftbound Organized Play Promotional Cards', 56), ('Legacy', 12), ('Unleashed', 11), ('Vendetta', 5), ('Spiritforged', 4), ('Riftbound Promotional Cards', 2)]
+union-arena: 5223 items · 11 with no photo · fallbacks: backup 0, sibling 3 · worst sets [('UE27BT: Umamusume: Pretty Derby', 3), ('UE27ST: Umamusume: Pretty Derby Starter Deck', 3), ('UE26BT: GURREN LAGANN', 3), ('UEX08BT: BLEACH: Thousand-Year Blood War Vol.3 Release Event Cards', 2)]
+yugioh: 4534 items · 25 with no photo · fallbacks: backup 0, sibling 631 · worst sets [('Beyond the Brave', 5), ("Duelist's Advance", 5), ('Chaos Origins', 4), ('Doom of Dimensions', 4), ('Maze of Machines', 1), ('Magnificent Maestros', 1)]
