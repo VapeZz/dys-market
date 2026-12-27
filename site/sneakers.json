@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-27",
  "sources": [
   [
    "Sneaker Files",
@@ -10,186 +10,11 @@
    "https://sneakerfiles.com/air-jordan-release-dates"
   ],
   [
-   "Complex (Jordan dates)",
-   "https://www.complex.com/sneakers/a/victor-deng/air-jordan-release-dates-december-2026-space-jam-jordan-11"
-  ],
-  [
    "Sole Retriever (New Balance)",
    "https://soleretriever.com/sneaker-release-dates/new-balance?page=1"
   ]
  ],
  "releases": [
-  {
-   "d": "2026-11-29",
-   "n": "HOMERUN NYC x Nike Air Trainer SC Low",
-   "cw": "Black/Base Grey",
-   "c": "IV5571-001",
-   "r": 120,
-   "b": "Nike",
-   "h": 2
-  },
-  {
-   "d": "2026-11-30",
-   "n": "Air Jordan 3 \"Middle East\"",
-   "cw": "Soft Pearl/Mink Brown-Light Orewood Brown-Pomegranate",
-   "c": "IX6986-047",
-   "r": 215,
-   "b": "Jordan",
-   "h": 2
-  },
-  {
-   "d": "2026-11-30",
-   "n": "Well Off Forever x Nike Air DT Proto 92",
-   "cw": "White/Metallic Gold-Off Noir",
-   "c": "JF7593-100",
-   "r": 180,
-   "b": "Nike",
-   "h": 2
-  },
-  {
-   "d": "2026-11-30",
-   "n": "adidas Anthony Edwards 3 \"Ant-Man\"",
-   "cw": "Black/White-Red",
-   "c": "HP4712",
-   "r": 150,
-   "b": "adidas",
-   "h": 1
-  },
-  {
-   "d": "2026-12-01",
-   "n": "Nike LeBron 24 \"Chosen 1s\"",
-   "cw": "Tour Yellow/Midnight Navy-White-Metallic Gold",
-   "c": "IO8201-700",
-   "r": 200,
-   "b": "Nike",
-   "h": 1
-  },
-  {
-   "d": "2026-12-03",
-   "n": "Jordan Tatum 5 \"Sunset\"",
-   "cw": "Black/Clementine-Amarillo-Infrared 23",
-   "c": "IO1746-002",
-   "r": 135,
-   "b": "Jordan",
-   "h": 1
-  },
-  {
-   "d": "2026-12-03",
-   "n": "Nike Air Bakin \"Black White\"",
-   "cw": "Black/White",
-   "c": "IQ5365-001",
-   "r": 170,
-   "b": "Nike",
-   "h": 1
-  },
-  {
-   "d": "2026-12-03",
-   "n": "Nike Ja 4 \"Code Red\"",
-   "cw": "Bright Crimson/Black-Cobalt Bliss",
-   "c": "IM4135-603",
-   "r": 130,
-   "b": "Nike",
-   "h": 1
-  },
-  {
-   "d": "2026-12-04",
-   "n": "Nike Air Max 95 Big Bubble \"7-Eleven\"",
-   "cw": "Sail/Total Orange-Sport Green-Metallic Silver",
-   "c": "IR1944-102",
-   "r": 190,
-   "b": "Nike",
-   "h": 2
-  },
-  {
-   "d": "2026-12-04",
-   "n": "adidas Anthony Edwards 3 \"Dr. Doom\"",
-   "cw": "Green/White-Black",
-   "c": "HP4158",
-   "r": 150,
-   "b": "adidas",
-   "h": 1
-  },
-  {
-   "d": "2026-12-05",
-   "n": "Air Jordan 10 \"Sacramento\"",
-   "cw": "Black/Metallic Silver-Dark Concord",
-   "c": "HJ6779-002",
-   "r": 215,
-   "b": "Jordan",
-   "h": 2
-  },
-  {
-   "d": "2026-12-05",
-   "n": "Nike Air Foamposite One \"Mummy\"",
-   "cw": "Phantom/Barely Volt-White-Sequoia",
-   "c": "IZ1476-001",
-   "r": 240,
-   "b": "Nike",
-   "h": 2
-  },
-  {
-   "d": "2026-12-05",
-   "n": "Nike Caitlin 1 PVD \"Warning Code\"",
-   "cw": "Yellow Zest/Racer Blue-Soft Yellow",
-   "c": "JF3474-700",
-   "r": 140,
-   "b": "Nike",
-   "h": 1
-  },
-  {
-   "d": "2026-12-05",
-   "n": "Nike Zoom Hyperflight \"Green Apple\"",
-   "cw": "Green Apple/Black-Volt",
-   "c": "IZ1481-300",
-   "r": 170,
-   "b": "Nike",
-   "h": 1
-  },
-  {
-   "d": "2026-12-05",
-   "n": "Pharrell x adidas Adistar Jellyfish \"Auburn Timber\"",
-   "cw": "Auburn/Timber-Yellow",
-   "c": "KK2889",
-   "r": 300,
-   "b": "adidas",
-   "h": 2
-  },
-  {
-   "d": "2026-12-05",
-   "n": "Pharrell x adidas Adistar Jellyfish \"Dark Brown Frozen Green\"",
-   "cw": "Dark Brown/Frozen Green",
-   "c": "KK2888",
-   "r": 300,
-   "b": "adidas",
-   "h": 2
-  },
-  {
-   "d": "2026-12-05",
-   "n": "SoleFly x Air Jordan 5",
-   "cw": "Black/Aurora Green-Anthracite-Muslin",
-   "c": "IU0734-001",
-   "r": 225,
-   "b": "Jordan",
-   "h": 3
-  },
-  {
-   "d": "2026-12-05",
-   "n": "Tekken x Nike Air Max 1 Low Poly \"Combo\"",
-   "cw": "Neutral Grey/French Blue-Chile Red",
-   "c": "IW1290-001",
-   "r": 160,
-   "b": "Nike",
-   "h": 2
-  },
-  {
-   "d": "2026-12-05",
-   "n": "UNheardof x adidas Adistar Control 5 \"Doggy Runner\"",
-   "cw": null,
-   "c": null,
-   "r": null,
-   "b": "adidas",
-   "h": 1
-  },
   {
    "d": "2026-12-08",
    "n": "PaisaBoys x Nike SB P-Rod 1",
@@ -237,6 +62,15 @@
   },
   {
    "d": "2026-12-11",
+   "n": "New Balance Kawhi 5 \"Slate Grey\"",
+   "cw": "Slate Grey",
+   "c": "UKLS3QZ",
+   "r": 160,
+   "b": "New Balance",
+   "h": 1
+  },
+  {
+   "d": "2026-12-11",
    "n": "Nike Air Foamposite One \"Floral\"",
    "cw": "Black/Metallic Gold-Black",
    "c": "AA3963-002",
@@ -261,6 +95,15 @@
    "r": 235,
    "b": "Jordan",
    "h": 3
+  },
+  {
+   "d": "2026-12-12",
+   "n": "Bleue Burnham x New Balance 991v1 Made in UK",
+   "cw": "Black",
+   "c": "BBXNBV1B",
+   "r": null,
+   "b": "New Balance",
+   "h": 1
   },
   {
    "d": "2026-12-12",
@@ -296,6 +139,33 @@
    "c": "100301694",
    "r": 130,
    "b": "Reebok",
+   "h": 1
+  },
+  {
+   "d": "2026-12-16",
+   "n": "Action Bronson x New Balance 2811 \"Baklava\"",
+   "cw": "Juice Juice",
+   "c": "U28118NQ",
+   "r": 180,
+   "b": "New Balance",
+   "h": 2
+  },
+  {
+   "d": "2026-12-17",
+   "n": "New Balance TL900 \"Altitude Black\"",
+   "cw": "Altitude Black",
+   "c": "UTL902QU",
+   "r": 130,
+   "b": "New Balance",
+   "h": 1
+  },
+  {
+   "d": "2026-12-17",
+   "n": "New Balance TL900 \"Field Green\"",
+   "cw": "Field Green/Black",
+   "c": "UTL908KW",
+   "r": 130,
+   "b": "New Balance",
    "h": 1
   },
   {
@@ -462,15 +332,6 @@
   },
   {
    "d": "2026-12-21",
-   "n": "New Balance 991v1 Made in UK \"Raven Chipmunk\" Harris Tweed",
-   "cw": "Raven Chipmunk",
-   "c": "M991HT1",
-   "r": 250,
-   "b": "New Balance",
-   "h": 1
-  },
-  {
-   "d": "2026-12-21",
    "n": "New Balance Tokyo Design Studio Niobium C_1 \"Fugazi\"",
    "cw": null,
    "c": "MSNB18GX",
@@ -567,6 +428,15 @@
    "r": 155,
    "b": "Jordan",
    "h": 3
+  },
+  {
+   "d": "2026-12-30",
+   "n": "New Balance 991v1 Made in UK \"Raven Chipmunk\" Harris Tweed",
+   "cw": "Raven Chipmunk",
+   "c": "M991HT1",
+   "r": 250,
+   "b": "New Balance",
+   "h": 1
   },
   {
    "d": "2026-12-31",
@@ -1008,6 +878,24 @@
    "r": 240,
    "b": "Nike",
    "h": 2
+  },
+  {
+   "d": "2027-03-06",
+   "n": "Air Jordan 3 \"Neo Pink\" 2027",
+   "cw": "White/Neo Pink-Cement Grey-Iron Grey",
+   "c": "IX6149-100",
+   "r": 215,
+   "b": "Jordan",
+   "h": 2
+  },
+  {
+   "d": "2027-03-06",
+   "n": "Air Jordan 5 \"Phoenix Suns\" 2027",
+   "cw": "White/Safety Orange-Safety Orange-Electro Purple",
+   "c": "DD0587-105",
+   "r": 215,
+   "b": "Jordan",
+   "h": 2
   }
  ],
  "picks": [
@@ -1025,11 +913,6 @@
    "c": "JA7845-800",
    "v": "cop",
    "why": "A player-exclusive style Kobe 3 Protro for Jalen Brunson. Kobe Protros plus a Knicks star should keep demand high."
-  },
-  {
-   "c": "IU0734-001",
-   "v": "cop",
-   "why": "SoleFly collabs are limited and usually trade above retail. Expect a fast sellout at $225."
   },
   {
    "c": "IU5238-500",
@@ -1075,6 +958,26 @@
    "c": "U9904D8",
    "v": "cop",
    "why": "JJJJound x New Balance 990v3 at $220. JJJJound drops are limited and their NB pairs have a history of selling out."
+  },
+  {
+   "c": "IU0737-001",
+   "v": "cop",
+   "why": "Free The Youth Jordan 3 collabs are limited and tend to trade over retail. Retail price is not listed yet."
+  },
+  {
+   "c": "JF9127-001",
+   "v": "cop",
+   "why": "Fragment x Nike Book 3 at $155. Fragment collabs run small and usually sell out. It is further out, on Feb 10."
+  },
+  {
+   "c": "HV0823-002",
+   "v": "wear",
+   "why": "Air Jordan 4 \"Spotlight\" at $220 is a general-release AJ4. Buy to wear, resale usually sits near retail."
+  },
+  {
+   "c": "IX0206-001",
+   "v": "wait",
+   "why": "Air Jordan 14 \"Chartreuse\" at $215. General-release Jordan 14s often sit or hit sales, so there is no rush."
   }
  ]
 }
