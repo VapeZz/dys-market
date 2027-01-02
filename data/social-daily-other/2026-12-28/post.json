@@ -1,0 +1,76 @@
+{
+ "date": "2026-12-28",
+ "game": "lorcana",
+ "theme": "dip",
+ "cards": [
+  {
+   "id": 647663,
+   "name": "Mickey Mouse - Brave Little Prince (Iconic)",
+   "set": "Fabled",
+   "gid": 24348,
+   "game": "lorcana",
+   "now": 250000,
+   "old": 400000,
+   "pct": -37.5,
+   "rarity": "Iconic"
+  },
+  {
+   "id": 651107,
+   "name": "Winnie the Pooh - Hunny Wizard (Enchanted)",
+   "set": "Fabled",
+   "gid": 24348,
+   "game": "lorcana",
+   "now": 129637,
+   "old": 157326,
+   "pct": -17.6,
+   "rarity": "Enchanted"
+  },
+  {
+   "id": 722373,
+   "name": "Mickey Mouse - Best in Town",
+   "set": "Hyperia City",
+   "gid": 24740,
+   "game": "lorcana",
+   "now": 567,
+   "old": 677,
+   "pct": -16.2,
+   "rarity": "Super Rare"
+  },
+  {
+   "id": 702665,
+   "name": "Winnie the Pooh - Hunny Archmage (Epic)",
+   "set": "Attack of the Vine!",
+   "gid": 24666,
+   "game": "lorcana",
+   "now": 835,
+   "old": 974,
+   "pct": -14.3,
+   "rarity": "Epic"
+  }
+ ],
+ "card": {
+  "id": 647663,
+  "name": "Mickey Mouse - Brave Little Prince (Iconic)",
+  "set": "Fabled",
+  "gid": 24348,
+  "game": "lorcana",
+  "now": 250000,
+  "old": 400000,
+  "pct": -37.5,
+  "rarity": "Iconic"
+ },
+ "caption": "This Lorcana card dropped 38% this week 📉 Buy the dip?\nPrices: TCGplayer market\n\n1. Mickey Mouse - Brave Little Prince (Iconic) (Fabled): $2,500.00, down 38%\n2. Winnie the Pooh - Hunny Wizard (Enchanted) (Fabled): $1,296.37, down 18%\n3. Mickey Mouse - Best in Town (Hyperia City): $5.67, down 16%\n4. Winnie the Pooh - Hunny Archmage (Epic) (Attack of the Vine!): $8.35, down 14%\n\nWhich one would you buy? 👇 Check your Lorcana cards free at market.driveyourstyle.net (link in bio)\n\n#lorcana #disneylorcana #lorcanatcg #disney #tcg",
+ "slides": [
+  "https://market.driveyourstyle.net/social-daily-other/2026-12-28/slide-1.jpg",
+  "https://market.driveyourstyle.net/social-daily-other/2026-12-28/slide-2.jpg",
+  "https://market.driveyourstyle.net/social-daily-other/2026-12-28/slide-3.jpg",
+  "https://market.driveyourstyle.net/social-daily-other/2026-12-28/slide-4.jpg",
+  "https://market.driveyourstyle.net/social-daily-other/2026-12-28/slide-5.jpg",
+  "https://market.driveyourstyle.net/social-daily-other/2026-12-28/slide-6.jpg"
+ ],
+ "short": "https://market.driveyourstyle.net/social-daily-other/2026-12-28/short.mp4",
+ "short_title": "This Lorcana card dropped 38% this week 📉 Buy the dip? #lorcana",
+ "title": "Lorcana card down 38% 👀 Guess it",
+ "voice": "af_heart",
+ "seconds": 16.4
+}

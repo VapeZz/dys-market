@@ -1,0 +1,87 @@
+{
+ "date": "2026-12-27",
+ "span": "Dec 20–Dec 27",
+ "caption": "📈📉 $100 in Blastoise a week ago is worth $195 today\nPrices: TCGplayer market\n\nWinners Dec 20–Dec 27:\n1. Blastoise (POP Series 3): $209.99, up 94%\n2. Gengar - 050/088 (Cosmos Holo) (Blister Exclusives): $10.32, up 48%\n3. N's Zekrom - 031 (Pokemon Center Exclusive) (Mega Evolution Promo): $57.47, up 46%\n\nLosers:\n1. Goodra - 077 (Mega Evolution Promo): $12.24, down 40%\n2. Mega Meganium ex -761/742 (Start Deck 100 Battle Collection): $125.00, down 31%\n\nBuy the dip or chase the pump? 👇\n\nPrices are TCGplayer market prices we track every night. Look up any card free at market.driveyourstyle.net (link in bio).\n\n#pokemontcg #pokemoncards #pokemon #pokemontcgcommunity #pokemoncollection #tcg #tradingcards #cardcollector #pokemoncollector #lasvegas #vegaspokemon #driveyourstyle",
+ "caption_tiktok": "$100 in this Pokémon card a week ago = $195 today 📈 …and one lost 40% 📉\nPrices: TCGplayer market\n\nWinner or loser, which would you buy? 👇 Free prices at market.driveyourstyle.net (link in bio)\n\n#pokemon #pokemoncards #pokemontcg #cardcollecting #tcg",
+ "cards": [
+  {
+   "id": 83891,
+   "name": "Blastoise",
+   "set": "POP Series 3",
+   "gid": 1442,
+   "game": "pokemon",
+   "now": 20999,
+   "old": 10796,
+   "pct": 94.5
+  },
+  {
+   "id": 709697,
+   "name": "Gengar - 050/088 (Cosmos Holo)",
+   "set": "Blister Exclusives",
+   "gid": 2289,
+   "game": "pokemon",
+   "now": 1032,
+   "old": 699,
+   "pct": 47.6
+  },
+  {
+   "id": 680481,
+   "name": "N's Zekrom - 031 (Pokemon Center Exclusive)",
+   "set": "Mega Evolution Promo",
+   "gid": 24451,
+   "game": "pokemon",
+   "now": 5747,
+   "old": 3926,
+   "pct": 46.4
+  },
+  {
+   "id": 694688,
+   "name": "Goodra - 077",
+   "set": "Mega Evolution Promo",
+   "gid": 24451,
+   "game": "pokemon",
+   "now": 1224,
+   "old": 2043,
+   "pct": -40.1
+  },
+  {
+   "id": 670138,
+   "name": "Mega Meganium ex -761/742",
+   "set": "Start Deck 100 Battle Collection",
+   "gid": 24567,
+   "game": "pokemon-jp",
+   "now": 12500,
+   "old": 18012,
+   "pct": -30.6
+  }
+ ],
+ "winners": [
+  83891,
+  709697,
+  680481
+ ],
+ "losers": [
+  694688,
+  670138
+ ],
+ "slides": [
+  "https://market.driveyourstyle.net/social/2026-12-27/slide-1.jpg",
+  "https://market.driveyourstyle.net/social/2026-12-27/slide-2.jpg",
+  "https://market.driveyourstyle.net/social/2026-12-27/slide-3.jpg",
+  "https://market.driveyourstyle.net/social/2026-12-27/slide-4.jpg",
+  "https://market.driveyourstyle.net/social/2026-12-27/slide-5.jpg",
+  "https://market.driveyourstyle.net/social/2026-12-27/slide-6.jpg",
+  "https://market.driveyourstyle.net/social/2026-12-27/slide-7.jpg"
+ ],
+ "slides_tiktok": [
+  "https://market.driveyourstyle.net/social/2026-12-27/tt-1.jpg",
+  "https://market.driveyourstyle.net/social/2026-12-27/tt-2.jpg",
+  "https://market.driveyourstyle.net/social/2026-12-27/tt-3.jpg",
+  "https://market.driveyourstyle.net/social/2026-12-27/tt-4.jpg",
+  "https://market.driveyourstyle.net/social/2026-12-27/tt-5.jpg",
+  "https://market.driveyourstyle.net/social/2026-12-27/tt-6.jpg",
+  "https://market.driveyourstyle.net/social/2026-12-27/tt-7.jpg"
+ ],
+ "short": "https://market.driveyourstyle.net/social/2026-12-27/short.mp4",
+ "short_title": "$100 in this Pokémon card a week ago is now $195 📈 Winners & losers #pokemon"
+}
