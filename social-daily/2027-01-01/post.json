@@ -1,0 +1,88 @@
+{
+ "date": "2027-01-01",
+ "game": "pokemon",
+ "theme": "jumps",
+ "cards": [
+  {
+   "id": 257484,
+   "name": "Vivillon - 17/146 (Cosmos Holo)",
+   "set": "Blister Exclusives",
+   "gid": 2289,
+   "game": "pokemon",
+   "now": 1791,
+   "old": 1492,
+   "pct": 20.0,
+   "rarity": "Promo"
+  },
+  {
+   "id": 713256,
+   "name": "Pikachu ex - 109 (30th Celebration)",
+   "set": "Mega Evolution Promo",
+   "gid": 24451,
+   "game": "pokemon",
+   "now": 1948,
+   "old": 1642,
+   "pct": 18.6,
+   "rarity": "Promo"
+  },
+  {
+   "id": 714386,
+   "name": "Lugia",
+   "set": "30th Celebration Classic Collection",
+   "gid": 24837,
+   "game": "pokemon",
+   "now": 13036,
+   "old": 11010,
+   "pct": 18.4,
+   "rarity": "Classic Collection"
+  },
+  {
+   "id": 712953,
+   "name": "Pikachu ex - 149/128",
+   "set": "30th Celebration",
+   "gid": 24722,
+   "game": "pokemon",
+   "now": 3246,
+   "old": 2765,
+   "pct": 17.4,
+   "rarity": "Special Illustration Rare"
+  },
+  {
+   "id": 155088,
+   "name": "Vulpix - 20/160 (Build-A-Bear Workshop Exclusive)",
+   "set": "Miscellaneous Cards & Products",
+   "gid": 2374,
+   "game": "pokemon",
+   "now": 4625,
+   "old": 3950,
+   "pct": 17.1,
+   "rarity": "Promo"
+  }
+ ],
+ "card": {
+  "id": 257484,
+  "name": "Vivillon - 17/146 (Cosmos Holo)",
+  "set": "Blister Exclusives",
+  "gid": 2289,
+  "game": "pokemon",
+  "now": 1791,
+  "old": 1492,
+  "pct": 20.0,
+  "rarity": "Promo"
+ },
+ "caption": "This Pokémon card jumped 20% this week 📈 Can you guess it before #1?\nPrices: TCGplayer market\n\n1. Vivillon - 17/146 (Cosmos Holo) (Blister Exclusives): $17.91, up 20%\n2. Pikachu ex - 109 (30th Celebration) (Mega Evolution Promo): $19.48, up 19%\n3. Lugia (30th Celebration Classic Collection): $130.36, up 18%\n4. Pikachu ex (30th Celebration): $32.46, up 17%\n5. Vulpix - 20/160 (Build-A-Bear Workshop Exclusive) (Miscellaneous Cards & Products): $46.25, up 17%\n\nWhich one would you buy? 👇 Check your Pokémon cards free at market.driveyourstyle.net (link in bio)\n\n#pokemon #pokemoncards #pokemontcg #cardcollecting #tcg",
+ "slides": [
+  "https://market.driveyourstyle.net/social-daily/2027-01-01/slide-1.jpg",
+  "https://market.driveyourstyle.net/social-daily/2027-01-01/slide-2.jpg",
+  "https://market.driveyourstyle.net/social-daily/2027-01-01/slide-3.jpg",
+  "https://market.driveyourstyle.net/social-daily/2027-01-01/slide-4.jpg",
+  "https://market.driveyourstyle.net/social-daily/2027-01-01/slide-5.jpg",
+  "https://market.driveyourstyle.net/social-daily/2027-01-01/slide-6.jpg",
+  "https://market.driveyourstyle.net/social-daily/2027-01-01/slide-7.jpg"
+ ],
+ "short": "https://market.driveyourstyle.net/social-daily/2027-01-01/short.mp4",
+ "short_title": "This Pokémon card jumped 20% this week 📈 Can you guess it before #1? #pokemon",
+ "title": "Pokémon card up 20% 👀 Guess it",
+ "voice": "af_heart",
+ "seconds": 22.2
+}

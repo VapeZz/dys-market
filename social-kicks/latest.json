@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-31",
+ "mode": "drop",
+ "title": "Cop or drop? Thu Dec 31",
+ "first": "Cop or drop? 👟 2 pairs drop Thu Dec 31, $180 retail. Vote on each before you swipe 👀",
+ "caption": "Cop or drop? 👟 2 pairs drop Thu Dec 31, $180 retail. Vote on each before you swipe 👀\n\nOur calls (no peeking 🙈):\n1. CPFM x Nike Flea 1 \"Barley\": $180 retail → $300 eBay (+$66) · Cop\n2. CPFM x Nike Flea 1 \"Cave Purple\": $180 retail → $204 eBay (−$21) · Cop to wear\n\neBay = median sold price (5+ sales) or the low end of new pairs listed. Profit after ~8% tax, eBay fees and shipping. Prices vary by size and change fast.\n\nAgree with our calls? 👇\n\n🛒 Links for every pair (eBay links are affiliate links): market.driveyourstyle.net/social-kicks (link in bio)\n\n#sneakers #sneakerreleases #copordrop #resell #sneakerhead #jordan #nike #kicks #sneakernews #lasvegas #driveyourstyle",
+ "caption_tiktok": "Cop or drop? 👟 2 pairs drop Thu Dec 31, $180 retail. Vote on each before you swipe 👀 Agree with our calls? 👇 Links in bio #sneakers #copordrop #resell #jordan #nike",
+ "short_title": "Cop or drop? Vote before the reveal 👟 Sneakers dropping Thu Dec 31",
+ "slides": [
+  "https://market.driveyourstyle.net/social-kicks/2026-12-31/slide-1.jpg",
+  "https://market.driveyourstyle.net/social-kicks/2026-12-31/slide-2.jpg",
+  "https://market.driveyourstyle.net/social-kicks/2026-12-31/slide-3.jpg",
+  "https://market.driveyourstyle.net/social-kicks/2026-12-31/slide-4.jpg",
+  "https://market.driveyourstyle.net/social-kicks/2026-12-31/slide-5.jpg",
+  "https://market.driveyourstyle.net/social-kicks/2026-12-31/slide-6.jpg"
+ ],
+ "slides_tiktok": [
+  "https://market.driveyourstyle.net/social-kicks/2026-12-31/tt-1.jpg",
+  "https://market.driveyourstyle.net/social-kicks/2026-12-31/tt-2.jpg",
+  "https://market.driveyourstyle.net/social-kicks/2026-12-31/tt-3.jpg",
+  "https://market.driveyourstyle.net/social-kicks/2026-12-31/tt-4.jpg",
+  "https://market.driveyourstyle.net/social-kicks/2026-12-31/tt-5.jpg",
+  "https://market.driveyourstyle.net/social-kicks/2026-12-31/tt-6.jpg"
+ ],
+ "short": "https://market.driveyourstyle.net/social-kicks/2026-12-31/short.mp4",
+ "page": "https://market.driveyourstyle.net/social-kicks/2026-12-31/",
+ "pairs": [
+  {
+   "c": "IU5238-700",
+   "n": "CPFM x Nike Flea 1 \"Barley\"",
+   "d": "2026-12-31",
+   "r": 180,
+   "v": 299.74,
+   "src": "ask",
+   "call": "cop",
+   "profit": 66.36080000000001,
+   "said": null,
+   "right": null
+  },
+  {
+   "c": "IU5238-500",
+   "n": "CPFM x Nike Flea 1 \"Cave Purple\"",
+   "d": "2026-12-31",
+   "r": 180,
+   "v": 204.5,
+   "src": "ask",
+   "call": "wear",
+   "profit": -21.26000000000002,
+   "said": null,
+   "right": null
+  }
+ ]
+}

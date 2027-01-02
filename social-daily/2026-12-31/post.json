@@ -1,0 +1,88 @@
+{
+ "date": "2026-12-31",
+ "game": "pokemon",
+ "theme": "dip",
+ "cards": [
+  {
+   "id": 85605,
+   "name": "Gallade",
+   "set": "POP Series 7",
+   "gid": 1414,
+   "game": "pokemon",
+   "now": 1024,
+   "old": 1337,
+   "pct": -23.4,
+   "rarity": "Rare"
+  },
+  {
+   "id": 550209,
+   "name": "Unfair Stamp",
+   "set": "Twilight Masquerade",
+   "gid": 23473,
+   "game": "pokemon",
+   "now": 1668,
+   "old": 2178,
+   "pct": -23.4,
+   "rarity": "ACE SPEC Rare"
+  },
+  {
+   "id": 646871,
+   "name": "Teal Mask Ogerpon (Twilight Masquerade Stamp)",
+   "set": "Miscellaneous Cards & Products",
+   "gid": 2374,
+   "game": "pokemon",
+   "now": 5357,
+   "old": 6517,
+   "pct": -17.8,
+   "rarity": "Promo"
+  },
+  {
+   "id": 713261,
+   "name": "Nidorina - 101 (30th Celebration) (Pokemon Center Exclusive)",
+   "set": "Mega Evolution Promo",
+   "gid": 24451,
+   "game": "pokemon",
+   "now": 9837,
+   "old": 11191,
+   "pct": -12.1,
+   "rarity": "Promo"
+  },
+  {
+   "id": 642228,
+   "name": "Joltik - 116/086",
+   "set": "White Flare",
+   "gid": 24326,
+   "game": "pokemon",
+   "now": 2326,
+   "old": 2631,
+   "pct": -11.6,
+   "rarity": "Illustration Rare"
+  }
+ ],
+ "card": {
+  "id": 85605,
+  "name": "Gallade",
+  "set": "POP Series 7",
+  "gid": 1414,
+  "game": "pokemon",
+  "now": 1024,
+  "old": 1337,
+  "pct": -23.4,
+  "rarity": "Rare"
+ },
+ "caption": "This Pokémon card dropped 23% this week 📉 Buy the dip?\nPrices: TCGplayer market\n\n1. Gallade (POP Series 7): $10.24, down 23%\n2. Unfair Stamp (Twilight Masquerade): $16.68, down 23%\n3. Teal Mask Ogerpon (Twilight Masquerade Stamp) (Miscellaneous Cards & Products): $53.57, down 18%\n4. Nidorina - 101 (30th Celebration) (Pokemon Center Exclusive) (Mega Evolution Promo): $98.37, down 12%\n5. Joltik (White Flare): $23.26, down 12%\n\nWhich one would you buy? 👇 Check your Pokémon cards free at market.driveyourstyle.net (link in bio)\n\n#pokemon #pokemoncards #pokemontcg #cardcollecting #tcg",
+ "slides": [
+  "https://market.driveyourstyle.net/social-daily/2026-12-31/slide-1.jpg",
+  "https://market.driveyourstyle.net/social-daily/2026-12-31/slide-2.jpg",
+  "https://market.driveyourstyle.net/social-daily/2026-12-31/slide-3.jpg",
+  "https://market.driveyourstyle.net/social-daily/2026-12-31/slide-4.jpg",
+  "https://market.driveyourstyle.net/social-daily/2026-12-31/slide-5.jpg",
+  "https://market.driveyourstyle.net/social-daily/2026-12-31/slide-6.jpg",
+  "https://market.driveyourstyle.net/social-daily/2026-12-31/slide-7.jpg"
+ ],
+ "short": "https://market.driveyourstyle.net/social-daily/2026-12-31/short.mp4",
+ "short_title": "This Pokémon card dropped 23% this week 📉 Buy the dip? #pokemon",
+ "title": "Pokémon card down 23% 👀 Guess it",
+ "voice": "af_heart",
+ "seconds": 22.5
+}

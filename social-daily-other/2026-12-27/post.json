@@ -1,0 +1,88 @@
+{
+ "date": "2026-12-27",
+ "game": "riftbound",
+ "theme": "jumps",
+ "cards": [
+  {
+   "id": 722321,
+   "name": "Neeko, Blending In",
+   "set": "Radiance",
+   "gid": 24819,
+   "game": "riftbound",
+   "now": 517,
+   "old": 321,
+   "pct": 61.1,
+   "rarity": "Epic"
+  },
+  {
+   "id": 689172,
+   "name": "Yasuo, Unforgiven (Metal) (Prize Wall)",
+   "set": "Riftbound Organized Play Promotional Cards",
+   "gid": 24528,
+   "game": "riftbound",
+   "now": 344800,
+   "old": 273217,
+   "pct": 26.2,
+   "rarity": "Promo"
+  },
+  {
+   "id": 697497,
+   "name": "Calm Rune (R02c)",
+   "set": "Unleashed",
+   "gid": 24560,
+   "game": "riftbound",
+   "now": 630,
+   "old": 504,
+   "pct": 25.0,
+   "rarity": "Promo"
+  },
+  {
+   "id": 685004,
+   "name": "Pyke, Dockside Butcher (Alternate Art)",
+   "set": "Unleashed",
+   "gid": 24560,
+   "game": "riftbound",
+   "now": 1460,
+   "old": 1208,
+   "pct": 20.9,
+   "rarity": "Showcase"
+  },
+  {
+   "id": 706085,
+   "name": "Rampage",
+   "set": "Vendetta",
+   "gid": 24698,
+   "game": "riftbound",
+   "now": 519,
+   "old": 432,
+   "pct": 20.1,
+   "rarity": "Uncommon"
+  }
+ ],
+ "card": {
+  "id": 722321,
+  "name": "Neeko, Blending In",
+  "set": "Radiance",
+  "gid": 24819,
+  "game": "riftbound",
+  "now": 517,
+  "old": 321,
+  "pct": 61.1,
+  "rarity": "Epic"
+ },
+ "caption": "This Riftbound card jumped 61% this week 📈 Can you guess it before #1?\nPrices: TCGplayer market\n\n1. Neeko, Blending In (Radiance): $5.17, up 61%\n2. Yasuo, Unforgiven (Metal) (Prize Wall) (Riftbound Organized Play Promotional Cards): $3,448.00, up 26%\n3. Calm Rune (R02c) (Unleashed): $6.30, up 25%\n4. Pyke, Dockside Butcher (Alternate Art) (Unleashed): $14.60, up 21%\n5. Rampage (Vendetta): $5.19, up 20%\n\nWhich one would you buy? 👇 Check your Riftbound cards free at market.driveyourstyle.net (link in bio)\n\n#riftbound #leagueoflegends #riftboundtcg #lol #tcg",
+ "slides": [
+  "https://market.driveyourstyle.net/social-daily-other/2026-12-27/slide-1.jpg",
+  "https://market.driveyourstyle.net/social-daily-other/2026-12-27/slide-2.jpg",
+  "https://market.driveyourstyle.net/social-daily-other/2026-12-27/slide-3.jpg",
+  "https://market.driveyourstyle.net/social-daily-other/2026-12-27/slide-4.jpg",
+  "https://market.driveyourstyle.net/social-daily-other/2026-12-27/slide-5.jpg",
+  "https://market.driveyourstyle.net/social-daily-other/2026-12-27/slide-6.jpg",
+  "https://market.driveyourstyle.net/social-daily-other/2026-12-27/slide-7.jpg"
+ ],
+ "short": "https://market.driveyourstyle.net/social-daily-other/2026-12-27/short.mp4",
+ "short_title": "This Riftbound card jumped 61% this week 📈 Can you guess it before #1? #riftbound",
+ "title": "Riftbound card up 61% 👀 Guess it",
+ "voice": "af_heart",
+ "seconds": 18.8
+}
